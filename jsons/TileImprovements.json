@@ -1,0 +1,163 @@
+[
+  {
+    "name": "Висячий сад",
+    "uniqueTo": "Вавилон",
+    "terrainsCanBeBuiltOn": [
+      "Hill",
+      "Plains"
+    ],
+    "techRequired": "Agriculture",
+    "turnsToBuild": 6,
+    "food": 1,
+    "science": 1
+  },
+  {
+    "name": "Андская терраса",
+    "uniqueTo": "Инки",
+    "terrainsCanBeBuiltOn": [
+      "Hill"
+    ],
+    "techRequired": "Agriculture",
+    "turnsToBuild": 7,
+    "food": 2
+  },
+  {
+    "name": "Чинампа",
+    "uniqueTo": "Ацтеки",
+    "terrainsCanBeBuiltOn": [
+      "Grassland",
+      "Jungle"
+    ],
+    "techRequired": "Agriculture",
+    "turnsToBuild": 6,
+    "food": 2,
+    "culture": 1
+  },
+  {
+    "name": "Каструм",
+    "uniqueTo": "Рим",
+    "terrainsCanBeBuiltOn": [
+      "Plains",
+      "Grassland",
+      "Hill"
+    ],
+    "techRequired": "Construction",
+    "turnsToBuild": 5,
+    "production": 1,
+    "gold": 1
+  },
+  {
+    "name": "Рисовое поле",
+    "uniqueTo": "Китай",
+    "terrainsCanBeBuiltOn": [
+      "Grassland"
+    ],
+    "techRequired": "Agriculture",
+    "turnsToBuild": 5,
+    "food": 1,
+    "production": 1
+  },
+  {
+    "name": "Нильское орошение",
+    "uniqueTo": "Египет",
+    "terrainsCanBeBuiltOn": [
+      "Desert",
+      "Plains"
+    ],
+    "techRequired": "Agriculture",
+    "turnsToBuild": 5,
+    "food": 2,
+    "gold": 1
+  },
+  {
+    "name": "Степной стан",
+    "uniqueTo": "Гунны",
+    "terrainsCanBeBuiltOn": [
+      "Plains",
+      "Grassland"
+    ],
+    "techRequired": "Animal Husbandry",
+    "turnsToBuild": 5,
+    "food": 1,
+    "production": 1,
+    "gold": 1
+  },
+  {
+    "name": "Королевский замок",
+    "uniqueTo": "Франция",
+    "terrainsCanBeBuiltOn": [
+      "Grassland",
+      "Plains",
+      "Hill"
+    ],
+    "techRequired": "Chivalry",
+    "turnsToBuild": 6,
+    "culture": 2,
+    "gold": 1
+  },
+  {
+    "name": "Военная колония",
+    "uniqueTo": "Македония",
+    "terrainsCanBeBuiltOn": [
+      "Plains",
+      "Grassland",
+      "Hill"
+    ],
+    "techRequired": "Bronze Working",
+    "turnsToBuild": 5,
+    "production": 2,
+    "gold": 1,
+    "culture": 1
+  },
+  {
+    "name": "Оросительный канал",
+    "uniqueTo": "Шумер",
+    "terrainsCanBeBuiltOn": [
+      "Desert",
+      "Plains"
+    ],
+    "techRequired": "Agriculture",
+    "turnsToBuild": 5,
+    "food": 2,
+    "production": 1
+  },
+  {
+    "name": "Оливковая роща",
+    "uniqueTo": "Древняя Греция",
+    "terrainsCanBeBuiltOn": [
+      "Hill",
+      "Plains"
+    ],
+    "techRequired": "Pottery",
+    "turnsToBuild": 5,
+    "food": 1,
+    "gold": 1,
+    "culture": 1
+  },
+  {
+    "name": "Колониальное поместье",
+    "uniqueTo": "Великобритания",
+    "terrainsCanBeBuiltOn": [
+      "Grassland",
+      "Plains",
+      "Jungle"
+    ],
+    "techRequired": "Navigation",
+    "turnsToBuild": 6,
+    "gold": 3,
+    "production": 1
+  },
+  {
+    "name": "Караван-сарай",
+    "uniqueTo": "Османская империя",
+    "terrainsCanBeBuiltOn": [
+      "Desert",
+      "Plains",
+      "Hill"
+    ],
+    "techRequired": "Currency",
+    "turnsToBuild": 5,
+    "gold": 2,
+    "culture": 1
+  }
+]

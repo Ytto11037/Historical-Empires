@@ -1,0 +1,652 @@
+[
+  {
+    "name": "Вавилонский лучник",
+    "uniqueTo": "Вавилон",
+    "unitType": "Ranged",
+    "movement": 2,
+    "strength": 6,
+    "cost": 50,
+    "requiredTech": "Construction",
+    "replaces": "Composite Bowman",
+    "rangedStrength": 14,
+    "range": 2,
+    "promotions": [
+      "Залп Иштар"
+    ],
+    "uniques": [
+      "[+20]% Strength <vs cities>"
+    ],
+    "obsoleteTech": "Machinery",
+    "upgradesTo": "Crossbowman"
+  },
+  {
+    "name": "Пращник уаракак",
+    "uniqueTo": "Инки",
+    "unitType": "Ranged",
+    "movement": 2,
+    "strength": 5,
+    "cost": 40,
+    "requiredTech": "Archery",
+    "replaces": "Archer",
+    "rangedStrength": 11,
+    "range": 2,
+    "promotions": [
+      "Андская ловкость"
+    ],
+    "uniques": [
+      "[+20]% Strength <vs [Mounted] units>"
+    ],
+    "obsoleteTech": "Machinery",
+    "upgradesTo": "Crossbowman"
+  },
+  {
+    "name": "Воин-ягуар",
+    "uniqueTo": "Ацтеки",
+    "unitType": "Melee",
+    "movement": 2,
+    "strength": 15,
+    "cost": 55,
+    "requiredTech": "Iron Working",
+    "replaces": "Swordsman",
+    "promotions": [
+      "Дух ягуара"
+    ],
+    "uniques": [
+      "[+15]% Strength <vs [Wounded] units>"
+    ],
+    "obsoleteTech": "Steel",
+    "upgradesTo": "Longswordsman"
+  },
+  {
+    "name": "Римский легионер",
+    "uniqueTo": "Рим",
+    "unitType": "Melee",
+    "movement": 2,
+    "strength": 16,
+    "cost": 55,
+    "requiredTech": "Iron Working",
+    "replaces": "Swordsman",
+    "promotions": [
+      "Строй черепаха"
+    ],
+    "uniques": [
+      "[+10]% Strength <when attacking>"
+    ],
+    "obsoleteTech": "Steel",
+    "upgradesTo": "Longswordsman"
+  },
+  {
+    "name": "Чу-ко-ну",
+    "uniqueTo": "Китай",
+    "unitType": "Ranged",
+    "movement": 2,
+    "strength": 6,
+    "cost": 65,
+    "requiredTech": "Machinery",
+    "replaces": "Crossbowman",
+    "rangedStrength": 15,
+    "range": 2,
+    "promotions": [
+      "Залпы самострела"
+    ],
+    "obsoleteTech": "Dynamite",
+    "upgradesTo": "Gatling Gun"
+  },
+  {
+    "name": "Лучник меджаи",
+    "uniqueTo": "Египет",
+    "unitType": "Ranged",
+    "movement": 2,
+    "strength": 5,
+    "cost": 40,
+    "requiredTech": "Archery",
+    "replaces": "Archer",
+    "rangedStrength": 10,
+    "range": 2,
+    "promotions": [
+      "Благословение Ра"
+    ],
+    "uniques": [
+      "[+25]% Strength <when defending>"
+    ],
+    "obsoleteTech": "Machinery",
+    "upgradesTo": "Crossbowman"
+  },
+  {
+    "name": "Гуннский налётчик",
+    "uniqueTo": "Гунны",
+    "unitType": "Mounted",
+    "movement": 5,
+    "strength": 14,
+    "cost": 50,
+    "requiredTech": "Horseback Riding",
+    "replaces": "Horseman",
+    "promotions": [
+      "Ярость степи"
+    ],
+    "obsoleteTech": "Chivalry",
+    "upgradesTo": "Knight"
+  },
+  {
+    "name": "Французский мушкетёр",
+    "uniqueTo": "Франция",
+    "unitType": "Melee",
+    "movement": 2,
+    "strength": 28,
+    "cost": 85,
+    "requiredTech": "Gunpowder",
+    "replaces": "Musketman",
+    "promotions": [
+      "Порыв"
+    ],
+    "obsoleteTech": "Rifling",
+    "upgradesTo": "Rifleman"
+  },
+  {
+    "name": "Энкиду-дикарь",
+    "uniqueTo": "Шумер",
+    "unitType": "Melee",
+    "movement": 2,
+    "strength": 12,
+    "cost": 35,
+    "replaces": "Warrior",
+    "promotions": [
+      "Дикая ярость"
+    ],
+    "uniques": [
+      "[+25]% Strength <vs [Mounted] units>",
+      "Heals [10] damage if it kills a unit"
+    ],
+    "obsoleteTech": "Iron Working",
+    "upgradesTo": "Swordsman"
+  },
+  {
+    "name": "Гоплит",
+    "uniqueTo": "Древняя Греция",
+    "unitType": "Melee",
+    "movement": 2,
+    "strength": 13,
+    "cost": 50,
+    "requiredTech": "Bronze Working",
+    "replaces": "Spearman",
+    "promotions": [
+      "Стена фаланги"
+    ],
+    "uniques": [
+      "[+50]% Strength <vs [Mounted] units>"
+    ],
+    "obsoleteTech": "Civil Service",
+    "upgradesTo": "Pikeman"
+  },
+  {
+    "name": "Красный мундир",
+    "uniqueTo": "Великобритания",
+    "unitType": "Melee",
+    "movement": 2,
+    "strength": 27,
+    "cost": 80,
+    "requiredTech": "Gunpowder",
+    "replaces": "Musketman",
+    "promotions": [
+      "Тонкая красная линия"
+    ],
+    "obsoleteTech": "Rifling",
+    "upgradesTo": "Rifleman"
+  },
+  {
+    "name": "Янычар",
+    "uniqueTo": "Османская империя",
+    "unitType": "Melee",
+    "movement": 2,
+    "strength": 28,
+    "cost": 85,
+    "requiredTech": "Gunpowder",
+    "replaces": "Musketman",
+    "promotions": [
+      "Корпус янычар"
+    ],
+    "obsoleteTech": "Rifling",
+    "upgradesTo": "Rifleman"
+  },
+  {
+    "name": "Страж ламассу",
+    "uniqueTo": "Вавилон",
+    "unitType": "Melee",
+    "movement": 2,
+    "strength": 18,
+    "cost": 70,
+    "requiredTech": "Civil Service",
+    "replaces": "Pikeman",
+    "promotions": [
+      "Крылатая защита"
+    ],
+    "uniques": [
+      "[+100]% Strength <vs [Mounted] units>"
+    ],
+    "obsoleteTech": "Metallurgy",
+    "upgradesTo": "Lancer"
+  },
+  {
+    "name": "Страж Солнца",
+    "uniqueTo": "Инки",
+    "unitType": "Melee",
+    "movement": 2,
+    "strength": 24,
+    "cost": 85,
+    "requiredTech": "Steel",
+    "replaces": "Longswordsman",
+    "promotions": [
+      "Дети Солнца"
+    ],
+    "uniques": [
+      "[+25]% Strength <when fighting in [Hill] tiles>"
+    ],
+    "obsoleteTech": "Gunpowder",
+    "upgradesTo": "Musketman"
+  },
+  {
+    "name": "Орлиный рыцарь",
+    "uniqueTo": "Ацтеки",
+    "unitType": "Melee",
+    "movement": 2,
+    "strength": 23,
+    "cost": 85,
+    "requiredTech": "Steel",
+    "replaces": "Longswordsman",
+    "promotions": [
+      "Падение орла"
+    ],
+    "uniques": [
+      "Heals [15] damage if it kills a unit"
+    ],
+    "obsoleteTech": "Gunpowder",
+    "upgradesTo": "Musketman"
+  },
+  {
+    "name": "Скорпион-баллиста",
+    "uniqueTo": "Рим",
+    "unitType": "Siege",
+    "movement": 2,
+    "strength": 8,
+    "rangedStrength": 15,
+    "range": 2,
+    "cost": 75,
+    "requiredTech": "Mathematics",
+    "replaces": "Catapult",
+    "promotions": [
+      "Легионные инженеры"
+    ],
+    "uniques": [
+      "[+30]% Strength <vs [Melee] units>"
+    ],
+    "obsoleteTech": "Physics",
+    "upgradesTo": "Trebuchet"
+  },
+  {
+    "name": "Ракета огненного дракона",
+    "uniqueTo": "Китай",
+    "unitType": "Siege",
+    "movement": 2,
+    "strength": 8,
+    "rangedStrength": 20,
+    "range": 2,
+    "cost": 100,
+    "requiredTech": "Physics",
+    "replaces": "Trebuchet",
+    "promotions": [
+      "Залп огненного дракона"
+    ],
+    "uniques": [
+      "[+30]% Strength <vs cities>"
+    ],
+    "obsoleteTech": "Metallurgy",
+    "upgradesTo": "Cannon"
+  },
+  {
+    "name": "Колесница фараона",
+    "uniqueTo": "Египет",
+    "unitType": "Mounted",
+    "movement": 4,
+    "strength": 8,
+    "rangedStrength": 11,
+    "range": 2,
+    "cost": 55,
+    "requiredTech": "The Wheel",
+    "replaces": "Chariot Archer",
+    "promotions": [
+      "Колесница Ра"
+    ],
+    "uniques": [
+      "[+20]% Strength <vs [Ranged] units>"
+    ],
+    "obsoleteTech": "Chivalry",
+    "upgradesTo": "Knight"
+  },
+  {
+    "name": "Гуннский конный лучник",
+    "uniqueTo": "Гунны",
+    "unitType": "Mounted",
+    "movement": 5,
+    "strength": 11,
+    "rangedStrength": 17,
+    "range": 2,
+    "cost": 80,
+    "requiredTech": "Chivalry",
+    "promotions": [
+      "Дождь стрел"
+    ],
+    "uniques": [
+      "Withdraws before melee combat"
+    ],
+    "obsoleteTech": "Metallurgy",
+    "upgradesTo": "Lancer"
+  },
+  {
+    "name": "Старая гвардия",
+    "uniqueTo": "Франция",
+    "unitType": "Melee",
+    "movement": 2,
+    "strength": 38,
+    "cost": 105,
+    "requiredTech": "Rifling",
+    "replaces": "Rifleman",
+    "promotions": [
+      "Императорская гвардия"
+    ],
+    "uniques": [
+      "[+25]% Strength <when attacking>"
+    ],
+    "obsoleteTech": "Replaceable Parts",
+    "upgradesTo": "Infantry"
+  },
+  {
+    "name": "Боевая повозка",
+    "uniqueTo": "Шумер",
+    "unitType": "Mounted",
+    "movement": 4,
+    "strength": 15,
+    "cost": 50,
+    "requiredTech": "The Wheel",
+    "promotions": [
+      "Таран повозок"
+    ],
+    "uniques": [
+      "[+25]% Strength <vs [Ranged] units>",
+      "[+15]% Strength <when attacking>"
+    ],
+    "obsoleteTech": "Chivalry",
+    "upgradesTo": "Knight"
+  },
+  {
+    "name": "Спартиат",
+    "uniqueTo": "Древняя Греция",
+    "unitType": "Melee",
+    "movement": 2,
+    "strength": 17,
+    "cost": 60,
+    "requiredTech": "Iron Working",
+    "replaces": "Swordsman",
+    "promotions": [
+      "Спартанская стойкость"
+    ],
+    "uniques": [
+      "[+30]% Strength <when below [50] HP>"
+    ],
+    "obsoleteTech": "Steel",
+    "upgradesTo": "Longswordsman"
+  },
+  {
+    "name": "Йоменский лучник",
+    "uniqueTo": "Великобритания",
+    "unitType": "Ranged",
+    "movement": 2,
+    "strength": 6,
+    "rangedStrength": 17,
+    "range": 2,
+    "cost": 70,
+    "requiredTech": "Machinery",
+    "replaces": "Crossbowman",
+    "promotions": [
+      "Залп длинных луков"
+    ],
+    "uniques": [
+      "[+25]% Strength <vs [Mounted] units>"
+    ],
+    "obsoleteTech": "Dynamite",
+    "upgradesTo": "Gatling Gun"
+  },
+  {
+    "name": "Бомбарда Урбана",
+    "uniqueTo": "Османская империя",
+    "unitType": "Siege",
+    "movement": 1,
+    "strength": 12,
+    "rangedStrength": 30,
+    "range": 2,
+    "cost": 130,
+    "requiredTech": "Metallurgy",
+    "replaces": "Cannon",
+    "promotions": [
+      "Имперская артиллерия"
+    ],
+    "uniques": [
+      "[+50]% Strength <vs cities>"
+    ],
+    "obsoleteTech": "Dynamite",
+    "upgradesTo": "Artillery"
+  },
+  {
+    "name": "Фаланга коршунов",
+    "uniqueTo": "Шумер",
+    "unitType": "Melee",
+    "movement": 2,
+    "strength": 14,
+    "cost": 50,
+    "requiredTech": "Bronze Working",
+    "replaces": "Spearman",
+    "promotions": [
+      "Стела коршунов"
+    ],
+    "uniques": [
+      "[+100]% Strength <vs [Mounted] units>"
+    ],
+    "obsoleteTech": "Civil Service",
+    "upgradesTo": "Pikeman"
+  },
+  {
+    "name": "Хаммурапи Законодатель",
+    "uniqueTo": "Вавилон",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": -1,
+    "replaces": "Great General",
+    "uniques": [
+      "Great Person - [War]",
+      "Can build [Citadel] improvements on tiles",
+      "[+15]% Strength bonus for [Military] units within [2] tiles",
+      "[+25]% Strength bonus for [Wounded] units within [2] tiles",
+      "[+25]% Strength bonus for [Ranged] units within [2] tiles"
+    ]
+  },
+  {
+    "name": "Пачакутек Сапа Инка",
+    "uniqueTo": "Инки",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": -1,
+    "replaces": "Great General",
+    "uniques": [
+      "Great Person - [War]",
+      "Can build [Citadel] improvements on tiles",
+      "[+15]% Strength bonus for [Military] units within [2] tiles",
+      "[1] Movement",
+      "Ignores Zone of Control"
+    ]
+  },
+  {
+    "name": "Монтесума Глашатай",
+    "uniqueTo": "Ацтеки",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": -1,
+    "replaces": "Great General",
+    "uniques": [
+      "Great Person - [War]",
+      "Can build [Citadel] improvements on tiles",
+      "[+15]% Strength bonus for [Military] units within [2] tiles",
+      "[+25]% Strength bonus for [Melee] units within [2] tiles",
+      "[+30]% Strength bonus for [Wounded] units within [2] tiles"
+    ]
+  },
+  {
+    "name": "Август Принцепс",
+    "uniqueTo": "Рим",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": -1,
+    "replaces": "Great General",
+    "uniques": [
+      "Great Person - [War]",
+      "Can build [Citadel] improvements on tiles",
+      "[+15]% Strength bonus for [Military] units within [3] tiles",
+      "[+20]% Strength bonus for [Melee] units within [2] tiles",
+      "May heal outside of friendly territory"
+    ]
+  },
+  {
+    "name": "Императрица У Цзэтянь",
+    "uniqueTo": "Китай",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": -1,
+    "replaces": "Great General",
+    "uniques": [
+      "Great Person - [War]",
+      "Can build [Citadel] improvements on tiles",
+      "[+10]% Strength bonus for [Military] units within [3] tiles",
+      "[+25]% Strength bonus for [Ranged] units within [2] tiles",
+      "[+25]% Strength bonus for [Siege] units within [2] tiles"
+    ]
+  },
+  {
+    "name": "Рамсес Великий",
+    "uniqueTo": "Египет",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": -1,
+    "replaces": "Great General",
+    "uniques": [
+      "Great Person - [War]",
+      "Can build [Citadel] improvements on tiles",
+      "[+15]% Strength bonus for [Military] units within [2] tiles",
+      "[+30]% Strength bonus for [Mounted] units within [2] tiles"
+    ]
+  },
+  {
+    "name": "Аттила Бич Божий",
+    "uniqueTo": "Гунны",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": -1,
+    "replaces": "Great General",
+    "uniques": [
+      "Great Person - [War]",
+      "Can build [Citadel] improvements on tiles",
+      "[+30]% Strength bonus for [Mounted] units within [2] tiles",
+      "[1] Movement",
+      "[+15]% Strength bonus for [Military] units within [2] tiles"
+    ]
+  },
+  {
+    "name": "Наполеон Бонапарт",
+    "uniqueTo": "Франция",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": -1,
+    "replaces": "Great General",
+    "uniques": [
+      "Great Person - [War]",
+      "Can build [Citadel] improvements on tiles",
+      "Great General provides double combat bonus",
+      "[+10]% Strength bonus for [Military] units within [2] tiles",
+      "[+30]% Strength bonus for [Siege] units within [3] tiles"
+    ]
+  },
+  {
+    "name": "Александр Великий",
+    "uniqueTo": "Македония",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": -1,
+    "replaces": "Great General",
+    "uniques": [
+      "Great Person - [War]",
+      "Can build [Citadel] improvements on tiles",
+      "Great General provides double combat bonus",
+      "[+10]% Strength bonus for [Military] units within [2] tiles",
+      "[+25]% Strength bonus for [Mounted] units within [2] tiles",
+      "[+25]% Strength bonus for [Melee] units within [2] tiles"
+    ]
+  },
+  {
+    "name": "Гильгамеш царь Урука",
+    "uniqueTo": "Шумер",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": -1,
+    "replaces": "Great General",
+    "uniques": [
+      "Great Person - [War]",
+      "Can build [Citadel] improvements on tiles",
+      "[+15]% Strength bonus for [Military] units within [2] tiles",
+      "[+25]% Strength bonus for [Melee] units within [2] tiles",
+      "Unit will heal every turn, even if it performs an action",
+      "May heal outside of friendly territory"
+    ]
+  },
+  {
+    "name": "Перикл Первый гражданин",
+    "uniqueTo": "Древняя Греция",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": -1,
+    "replaces": "Great General",
+    "uniques": [
+      "Great Person - [War]",
+      "Can build [Citadel] improvements on tiles",
+      "[+15]% Strength bonus for [Military] units within [2] tiles",
+      "[+25]% Strength bonus for [Melee] units within [2] tiles",
+      "[+25]% Strength bonus for [Water] units within [3] tiles"
+    ]
+  },
+  {
+    "name": "Королева Виктория",
+    "uniqueTo": "Великобритания",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": -1,
+    "replaces": "Great General",
+    "uniques": [
+      "Great Person - [War]",
+      "Can build [Citadel] improvements on tiles",
+      "[+10]% Strength bonus for [Military] units within [2] tiles",
+      "[+30]% Strength bonus for [Water] units within [3] tiles",
+      "[1] Movement"
+    ]
+  },
+  {
+    "name": "Сулейман Законодатель",
+    "uniqueTo": "Османская империя",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": -1,
+    "replaces": "Great General",
+    "uniques": [
+      "Great Person - [War]",
+      "Can build [Citadel] improvements on tiles",
+      "[+15]% Strength bonus for [Military] units within [2] tiles",
+      "[+30]% Strength bonus for [Siege] units within [3] tiles",
+      "[+25]% Strength bonus for [Melee] units within [2] tiles"
+    ]
+  }
+]

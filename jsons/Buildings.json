@@ -1,0 +1,168 @@
+[
+  {
+    "name": "Эсагила",
+    "uniqueTo": "Вавилон",
+    "cost": 75,
+    "maintenance": 1,
+    "replaces": "Library",
+    "requiredTech": "Writing",
+    "percentStatBonus": {
+      "science": 50
+    },
+    "science": 2
+  },
+  {
+    "name": "Склад кульки",
+    "uniqueTo": "Инки",
+    "cost": 40,
+    "maintenance": 1,
+    "replaces": "Granary",
+    "requiredTech": "Pottery",
+    "food": 2
+  },
+  {
+    "name": "Цомпантли",
+    "uniqueTo": "Ацтеки",
+    "cost": 60,
+    "maintenance": 1,
+    "replaces": "Temple",
+    "requiredTech": "Philosophy",
+    "faith": 3,
+    "culture": 2
+  },
+  {
+    "name": "Форум",
+    "uniqueTo": "Рим",
+    "cost": 80,
+    "maintenance": 0,
+    "replaces": "Market",
+    "requiredTech": "Currency",
+    "percentStatBonus": {
+      "gold": 25
+    },
+    "gold": 3,
+    "culture": 1
+  },
+  {
+    "name": "Академия Ханьлинь",
+    "uniqueTo": "Китай",
+    "cost": 120,
+    "maintenance": 1,
+    "replaces": "University",
+    "requiredTech": "Education",
+    "requiredBuilding": "Library",
+    "percentStatBonus": {
+      "science": 50
+    },
+    "science": 3,
+    "culture": 1
+  },
+  {
+    "name": "Обелиск Карнака",
+    "uniqueTo": "Египет",
+    "cost": 40,
+    "maintenance": 1,
+    "replaces": "Monument",
+    "culture": 3,
+    "faith": 1
+  },
+  {
+    "name": "Юртовая кузня",
+    "uniqueTo": "Гунны",
+    "cost": 100,
+    "maintenance": 1,
+    "replaces": "Workshop",
+    "requiredTech": "Machinery",
+    "percentStatBonus": {
+      "production": 20
+    },
+    "production": 3
+  },
+  {
+    "name": "Салон",
+    "uniqueTo": "Франция",
+    "cost": 120,
+    "maintenance": 1,
+    "replaces": "Bank",
+    "requiredTech": "Banking",
+    "requiredBuilding": "Market",
+    "gold": 2,
+    "culture": 3
+  },
+  {
+    "name": "Царские казармы Пеллы",
+    "uniqueTo": "Македония",
+    "cost": 400,
+    "maintenance": 2,
+    "requiredTech": "Bronze Working",
+    "percentStatBonus": {
+      "production": 25
+    },
+    "production": 4,
+    "cityStrength": 10
+  },
+  {
+    "name": "Зиккурат Ура",
+    "uniqueTo": "Шумер",
+    "cost": 60,
+    "maintenance": 1,
+    "replaces": "Temple",
+    "requiredTech": "Pottery",
+    "science": 1,
+    "culture": 2,
+    "faith": 1,
+    "production": 1,
+    "gold": 1
+  },
+  {
+    "name": "Афинский Ликей",
+    "uniqueTo": "Древняя Греция",
+    "cost": 120,
+    "maintenance": 1,
+    "replaces": "University",
+    "requiredTech": "Education",
+    "requiredBuilding": "Library",
+    "percentStatBonus": {
+      "science": 33
+    },
+    "science": 2,
+    "culture": 2
+  },
+  {
+    "name": "Королевская верфь",
+    "uniqueTo": "Великобритания",
+    "cost": 70,
+    "maintenance": 1,
+    "requiredTech": "Sailing",
+    "requiredBuilding": "Harbor",
+    "gold": 2,
+    "production": 2,
+    "food": 1
+  },
+  {
+    "name": "Высокая казна",
+    "uniqueTo": "Османская империя",
+    "cost": 120,
+    "maintenance": 1,
+    "replaces": "Bank",
+    "requiredTech": "Banking",
+    "requiredBuilding": "Market",
+    "percentStatBonus": {
+      "gold": 30
+    },
+    "gold": 4
+  },
+  {
+    "name": "Эдубба",
+    "uniqueTo": "Шумер",
+    "cost": 75,
+    "maintenance": 1,
+    "replaces": "Library",
+    "requiredTech": "Writing",
+    "percentStatBonus": {
+      "science": 25
+    },
+    "science": 2,
+    "culture": 2
+  }
+]
