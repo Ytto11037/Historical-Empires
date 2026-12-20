@@ -1,0 +1,256 @@
+[
+  {
+    "name": "Залп Иштар",
+    "uniques": [
+      "[+20]% Strength <vs [Mounted] units>"
+    ]
+  },
+  {
+    "name": "Андская ловкость",
+    "uniques": [
+      "[+15]% Strength <when defending>"
+    ]
+  },
+  {
+    "name": "Дух ягуара",
+    "uniques": [
+      "[+25]% Strength <when fighting in [Jungle] tiles>"
+    ]
+  },
+  {
+    "name": "Строй черепаха",
+    "uniques": [
+      "[+30]% Strength <vs [Ranged] units>"
+    ]
+  },
+  {
+    "name": "Залпы самострела",
+    "uniques": [
+      "[+25]% Strength <when defending>"
+    ]
+  },
+  {
+    "name": "Благословение Ра",
+    "uniques": [
+      "[+20]% Strength <when fighting in [Desert] tiles>"
+    ]
+  },
+  {
+    "name": "Ярость степи",
+    "uniques": [
+      "[+20]% Strength <when fighting in [Plains] tiles>"
+    ]
+  },
+  {
+    "name": "Порыв",
+    "uniques": [
+      "[+20]% Strength <when attacking>"
+    ]
+  },
+  {
+    "name": "Дикая ярость",
+    "uniques": [
+      "[+25]% Strength <when fighting in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Стена фаланги",
+    "uniques": [
+      "[+30]% Strength <when defending>"
+    ]
+  },
+  {
+    "name": "Тонкая красная линия",
+    "uniques": [
+      "[+25]% Strength <when defending>"
+    ]
+  },
+  {
+    "name": "Корпус янычар",
+    "uniques": [
+      "[+20]% Strength <vs cities>"
+    ]
+  },
+  {
+    "name": "Лекари гипасписты",
+    "uniques": [
+      "All adjacent units heal [10] HP when healing <before the [Renaissance era]>",
+      "All adjacent units heal [15] HP when healing <during the [Renaissance era]>",
+      "All adjacent units heal [20] HP when healing <during the [Industrial era]>",
+      "All adjacent units heal [25] HP when healing <during the [Modern era]>",
+      "All adjacent units heal [30] HP when healing <starting from the [Postmodern era]>",
+      "Unit will heal every turn, even if it performs an action",
+      "May heal outside of friendly territory",
+      "[-40]% Strength <when attacking>",
+      "[+15]% Strength <when defending>",
+      "[+10]% Strength <when defending> <starting from the [Renaissance era]>",
+      "[+10]% Strength <when defending> <starting from the [Industrial era]>",
+      "[+10]% Strength <when defending> <starting from the [Modern era]>",
+      "[+10]% Strength <when defending> <starting from the [Postmodern era]>"
+    ]
+  },
+  {
+    "name": "Стена сарисс",
+    "uniques": [
+      "[+40]% Strength <when defending>",
+      "[-30]% Strength <when attacking>",
+      "[+10]% Strength bonus for [Military] units within [1] tiles",
+      "[+10]% Strength <starting from the [Renaissance era]>",
+      "[+10]% Strength <starting from the [Industrial era]>",
+      "[+10]% Strength <starting from the [Modern era]>",
+      "[+10]% Strength <starting from the [Postmodern era]>",
+      "[+15]% Strength <when defending> <starting from the [Renaissance era]>",
+      "[+15]% Strength <when defending> <starting from the [Industrial era]>",
+      "[+15]% Strength <when defending> <starting from the [Modern era]>",
+      "[+15]% Strength <when defending> <starting from the [Postmodern era]>",
+      "[5] HP when healing <starting from the [Industrial era]>",
+      "[5] HP when healing <starting from the [Postmodern era]>"
+    ]
+  },
+  {
+    "name": "Атака соратников",
+    "uniques": [
+      "[+25]% Strength <when attacking>",
+      "[+30]% Strength <vs [Ranged] units>",
+      "[-35]% Strength <when defending>",
+      "Heals [10] damage if it kills a unit",
+      "[+15]% Strength <when attacking> <starting from the [Renaissance era]>",
+      "[+15]% Strength <when attacking> <starting from the [Industrial era]>",
+      "[+15]% Strength <when attacking> <starting from the [Modern era]>",
+      "[+15]% Strength <when attacking> <starting from the [Postmodern era]>",
+      "[1] Movement <starting from the [Industrial era]>"
+    ]
+  },
+  {
+    "name": "Македонский удар",
+    "uniques": [
+      "[-10]% Strength for enemy [Military] units in adjacent [All] tiles",
+      "[+30]% Strength <vs [Melee] units>",
+      "[-20]% Strength <when defending>",
+      "[+10]% Strength <starting from the [Renaissance era]>",
+      "[+10]% Strength <starting from the [Industrial era]>",
+      "[+10]% Strength <starting from the [Modern era]>",
+      "[+10]% Strength <starting from the [Postmodern era]>",
+      "[+10]% Strength <vs [Melee] units> <starting from the [Renaissance era]>",
+      "[+10]% Strength <vs [Melee] units> <starting from the [Industrial era]>",
+      "[+10]% Strength <vs [Melee] units> <starting from the [Modern era]>",
+      "[+10]% Strength <vs [Melee] units> <starting from the [Postmodern era]>"
+    ]
+  },
+  {
+    "name": "Критский стрелок",
+    "uniques": [
+      "[+30]% Strength <vs [Wounded] units>",
+      "[-20]% Strength <when defending>",
+      "[+15]% Strength <when attacking> <starting from the [Renaissance era]>",
+      "[+15]% Strength <when attacking> <starting from the [Industrial era]>",
+      "[+15]% Strength <when attacking> <starting from the [Modern era]>",
+      "[+15]% Strength <when attacking> <starting from the [Postmodern era]>",
+      "[1] Range <starting from the [Modern era]>"
+    ]
+  },
+  {
+    "name": "Осадное искусство Пеллы",
+    "uniques": [
+      "[+100]% Strength <vs cities>",
+      "[-60]% Strength <vs [Military] units>",
+      "[+25]% Strength <vs cities> <starting from the [Renaissance era]>",
+      "[+25]% Strength <vs cities> <starting from the [Industrial era]>",
+      "[+25]% Strength <vs cities> <starting from the [Modern era]>",
+      "[+25]% Strength <vs cities> <starting from the [Postmodern era]>",
+      "[1] Range <starting from the [Modern era]>"
+    ]
+  },
+  {
+    "name": "Стела коршунов",
+    "uniques": [
+      "[+15]% Strength <when defending>",
+      "[+15]% Strength <when fighting in [Friendly Land] tiles>"
+    ]
+  },
+  {
+    "name": "Горец Анд",
+    "uniques": [
+      "Can pass through impassable tiles"
+    ]
+  },
+  {
+    "name": "Крылатая защита",
+    "uniques": [
+      "[+25]% Strength <when fighting in [Friendly Land] tiles>",
+      "[+15]% Strength <when defending>"
+    ]
+  },
+  {
+    "name": "Дети Солнца",
+    "uniques": [
+      "Ignores Zone of Control",
+      "[+15]% Strength <when attacking>"
+    ]
+  },
+  {
+    "name": "Падение орла",
+    "uniques": [
+      "[1] Sight",
+      "[+15]% Strength <when attacking>"
+    ]
+  },
+  {
+    "name": "Легионные инженеры",
+    "uniques": [
+      "[+20]% Strength <vs cities>"
+    ]
+  },
+  {
+    "name": "Залп огненного дракона",
+    "uniques": [
+      "[+20]% Strength <vs [Melee] units>"
+    ]
+  },
+  {
+    "name": "Колесница Ра",
+    "uniques": [
+      "[+15]% Strength <when attacking>",
+      "[+20]% Strength <when fighting in [Desert] tiles>"
+    ]
+  },
+  {
+    "name": "Дождь стрел",
+    "uniques": [
+      "[+15]% Strength <vs [Wounded] units>",
+      "[+20]% Strength <when fighting in [Plains] tiles>"
+    ]
+  },
+  {
+    "name": "Императорская гвардия",
+    "uniques": [
+      "[+15]% Strength <when defending>",
+      "Heals [10] damage if it kills a unit"
+    ]
+  },
+  {
+    "name": "Таран повозок",
+    "uniques": [
+      "[+20]% Strength <when attacking>"
+    ]
+  },
+  {
+    "name": "Спартанская стойкость",
+    "uniques": [
+      "[+15]% Strength <when defending>",
+      "[+10]% Strength <when fighting in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Залп длинных луков",
+    "uniques": [
+      "[+20]% Strength <when defending>"
+    ]
+  },
+  {
+    "name": "Имперская артиллерия",
+    "uniques": [
+      "[+20]% Strength <when attacking>"
+    ]
+  }
+]

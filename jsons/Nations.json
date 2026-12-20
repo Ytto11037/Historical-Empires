@@ -1,0 +1,747 @@
+[
+  {
+    "name": "Вавилон",
+    "leaderName": "Хаммурапи",
+    "adjective": [
+      "вавилонский"
+    ],
+    "startBias": [
+      "River"
+    ],
+    "preferredVictoryType": "Scientific",
+    "startIntroPart1": "Greetings, mighty Hammurabi, lawgiver of Babylon!",
+    "startIntroPart2": "May your laws and your astronomers make the city of the Euphrates eternal.",
+    "declaringWar": "Your lands will be ruled by Babylonian law, whether you like it or not!",
+    "attacked": "You dare to defy the king of Babylon?",
+    "defeated": "The tablets are broken... Babylon falls.",
+    "introduction": "I am Hammurabi. Submit to the law, or face its consequences.",
+    "neutralHello": "Speak, and be brief.",
+    "hateHello": "Your name is cursed on every tablet.",
+    "tradeRequest": "Our scribes have drafted a fair agreement.",
+    "outerColor": [
+      0,
+      70,
+      130
+    ],
+    "innerColor": [
+      255,
+      220,
+      120
+    ],
+    "uniqueName": "Кодекс Хаммурапи",
+    "uniques": [
+      "[+3 Science] [in capital]",
+      "[+1 Science] from [River] tiles [in all cities]",
+      "[+50]% City Strength from defensive buildings",
+      "[+25]% Production when constructing [Walls] buildings [in all cities]",
+      "[+1 Science] [in all cities with a [Library]]"
+    ],
+    "cities": [
+      "Вавилон",
+      "Борсиппа",
+      "Сиппар",
+      "Дур-Курингалзу",
+      "Кута",
+      "Дильбат",
+      "Марад",
+      "Опис",
+      "Хит",
+      "Дер",
+      "Мари",
+      "Сиппар-Амнанум"
+    ]
+  },
+  {
+    "name": "Инки",
+    "leaderName": "Пачакутек",
+    "adjective": [
+      "инкский"
+    ],
+    "startBias": [
+      "Hill",
+      "Avoid [Forest]"
+    ],
+    "preferredVictoryType": "Cultural",
+    "startIntroPart1": "Greetings, Sapa Inca Pachacuti, son of the Sun!",
+    "startIntroPart2": "Lead the Four Quarters of the world to glory from the heights of the Andes.",
+    "declaringWar": "The Sun has decreed your fall!",
+    "attacked": "You attack the children of the Sun? The mountains will bury you.",
+    "defeated": "The Sun sets on Tawantinsuyu...",
+    "introduction": "I am Pachacuti, Sapa Inca of the Four Quarters.",
+    "neutralHello": "The Sun watches us both.",
+    "hateHello": "You are unworthy of the Sun's light.",
+    "tradeRequest": "Let our roads carry fair trade.",
+    "outerColor": [
+      190,
+      40,
+      40
+    ],
+    "innerColor": [
+      255,
+      215,
+      0
+    ],
+    "uniqueName": "Террасное земледелие Анд",
+    "uniques": [
+      "[+1 Food] from [Hill] tiles [in all cities]",
+      "Units ignore terrain costs when moving into any tile with Hills",
+      "[+15]% Strength <when defending> <when fighting in [Hill] tiles>",
+      "[+15]% Strength <when defending> <when fighting in [Mountain] tiles>",
+      "All newly-trained [Land] units [in all cities] receive the [Горец Анд] promotion",
+      "[+1 Gold] [in all cities connected to capital]",
+      "[+10]% [Food] [in all cities]"
+    ],
+    "cities": [
+      "Куско",
+      "Мачу-Пикчу",
+      "Ольянтайтамбо",
+      "Тумбес",
+      "Кито",
+      "Вилкабамба",
+      "Писак",
+      "Уануко",
+      "Чан-Чан",
+      "Тиуанако",
+      "Кахамарка",
+      "Арекипа"
+    ]
+  },
+  {
+    "name": "Ацтеки",
+    "leaderName": "Монтесума I",
+    "adjective": [
+      "ацтекский"
+    ],
+    "startBias": [
+      "Jungle",
+      "Coast"
+    ],
+    "preferredVictoryType": "Cultural",
+    "startIntroPart1": "Welcome, great Montezuma, Speaker of Tenochtitlan!",
+    "startIntroPart2": "The gods demand glory; feed them with victory.",
+    "declaringWar": "The gods thirst for your blood!",
+    "attacked": "You will pay for this with your hearts!",
+    "defeated": "The fifth sun has set on us...",
+    "introduction": "I am Montezuma, Speaker of the Mexica.",
+    "neutralHello": "State your business.",
+    "hateHello": "You will make a fine offering.",
+    "tradeRequest": "Our merchants, the Pochteca, propose a deal.",
+    "outerColor": [
+      20,
+      120,
+      100
+    ],
+    "innerColor": [
+      255,
+      200,
+      60
+    ],
+    "uniqueName": "Жертвенные пленники",
+    "uniques": [
+      "Earn [50]% of killed [Military] unit's [Cost] as [Culture]",
+      "[+1 Culture] from [Jungle] tiles [in all cities]",
+      "[+2 Faith] [in capital]",
+      "[+20]% Strength <vs [Wounded] units>",
+      "[+1 Faith] [in all cities with a [Temple]]"
+    ],
+    "cities": [
+      "Теночтитлан",
+      "Тескоко",
+      "Тлакопан",
+      "Аскапоцалько",
+      "Тлашкала",
+      "Чолула",
+      "Тлателолько",
+      "Сочимилько",
+      "Чалько",
+      "Куэрнавака",
+      "Тула",
+      "Шалтокан"
+    ]
+  },
+  {
+    "name": "Рим",
+    "leaderName": "Октавиан Август",
+    "adjective": [
+      "римский"
+    ],
+    "startBias": [
+      "Coast",
+      "Avoid [Tundra]"
+    ],
+    "preferredVictoryType": "Domination",
+    "startIntroPart1": "Hail Caesar, first citizen of Rome!",
+    "startIntroPart2": "Let your legions and your roads bind the world together.",
+    "declaringWar": "The Senate has decreed war. Rome will crush you!",
+    "attacked": "Barbarian! You will answer for this!",
+    "defeated": "The Eternal City... has fallen.",
+    "introduction": "I am Augustus. Rome extends her hand, and her sword.",
+    "neutralHello": "Ave. What does Rome owe you?",
+    "hateHello": "Rome has no patience for you.",
+    "tradeRequest": "The Senate approves of this trade.",
+    "outerColor": [
+      90,
+      0,
+      90
+    ],
+    "innerColor": [
+      255,
+      215,
+      0
+    ],
+    "uniqueName": "Все дороги ведут в Рим",
+    "uniques": [
+      "[+1 Production] [in all cities connected to capital]",
+      "[+20]% Strength <vs cities>",
+      "[+20]% Production when constructing [Military] units [in all cities]",
+      "[+10]% Strength <when fighting in [Friendly Land] tiles>",
+      "Heals [10] damage if it kills a unit <for [Melee] units>"
+    ],
+    "cities": [
+      "Рим",
+      "Анций",
+      "Кумы",
+      "Неаполь",
+      "Равенна",
+      "Арреций",
+      "Медиолан",
+      "Арпин",
+      "Цирцеи",
+      "Сеция",
+      "Сатрик",
+      "Ардея",
+      "Остия",
+      "Велитры",
+      "Вирикониум",
+      "Тарент",
+      "Брундизий",
+      "Цезаравгуста",
+      "Цезарея",
+      "Пальмира",
+      "Сигния",
+      "Аквилея",
+      "Кротон",
+      "Нуцерия",
+      "Тибур"
+    ]
+  },
+  {
+    "name": "Китай",
+    "leaderName": "У Цзэтянь",
+    "adjective": [
+      "китайский"
+    ],
+    "startBias": [
+      "River",
+      "Avoid [Tundra]"
+    ],
+    "preferredVictoryType": "Scientific",
+    "startIntroPart1": "Greetings, Empress Wu Zetian, ruler of the Middle Kingdom!",
+    "startIntroPart2": "May the Mandate of Heaven guide your dynasty to unmatched splendor.",
+    "declaringWar": "Heaven's mandate demands your punishment.",
+    "attacked": "You have insulted the Middle Kingdom.",
+    "defeated": "The dynasty has fallen, and the Mandate is lost.",
+    "introduction": "I am Wu Zetian, Empress of Heaven.",
+    "neutralHello": "Speak, honored guest.",
+    "hateHello": "You are a barbarian beyond the Wall.",
+    "tradeRequest": "May our silk and our friendship flourish.",
+    "outerColor": [
+      0,
+      130,
+      70
+    ],
+    "innerColor": [
+      255,
+      255,
+      200
+    ],
+    "uniqueName": "Небесный мандат",
+    "uniques": [
+      "[-15]% Culture cost of adopting new Policies",
+      "[+1 Food] from [Grassland] tiles [in all cities]",
+      "[+2 Gold] [in all cities with a world wonder]",
+      "[+10]% Strength <vs [Mounted] units>",
+      "[+15]% [Science] [in all cities with a [University]]"
+    ],
+    "cities": [
+      "Пекин",
+      "Шанхай",
+      "Гуанчжоу",
+      "Нанкин",
+      "Сиань",
+      "Чэнду",
+      "Ханчжоу",
+      "Тяньцзинь",
+      "Макао",
+      "Шаньдун",
+      "Куньмин",
+      "Ухань",
+      "Лоян",
+      "Кайфэн",
+      "Сучжоу",
+      "Чунцин"
+    ]
+  },
+  {
+    "name": "Египет",
+    "leaderName": "Рамсес II",
+    "adjective": [
+      "египетский"
+    ],
+    "startBias": [
+      "River",
+      "Desert"
+    ],
+    "preferredVictoryType": "Cultural",
+    "startIntroPart1": "Greetings, Ramesses, Pharaoh of the Two Lands!",
+    "startIntroPart2": "Build monuments that will outlast the sands of time.",
+    "declaringWar": "The sun god Ra condemns you!",
+    "attacked": "You dare strike Egypt?",
+    "defeated": "The Nile weeps for Egypt...",
+    "introduction": "I am Ramesses, Pharaoh of the Two Lands.",
+    "neutralHello": "Speak before the Pharaoh.",
+    "hateHello": "You will not see the afterlife.",
+    "tradeRequest": "The Nile blesses us both. Shall we trade?",
+    "outerColor": [
+      210,
+      170,
+      0
+    ],
+    "innerColor": [
+      20,
+      40,
+      120
+    ],
+    "uniqueName": "Дар Нила",
+    "uniques": [
+      "[+25]% Production when constructing [Wonders] buildings [in all cities]",
+      "[+1 Food] from [Fresh Water] tiles [in all cities]",
+      "[+3 Culture] [in capital]",
+      "[+2 Culture] [in all cities with a world wonder]",
+      "[+15]% Strength <when fighting in [Desert] tiles>"
+    ],
+    "cities": [
+      "Фивы",
+      "Мемфис",
+      "Гелиополь",
+      "Элефантина",
+      "Александрия",
+      "Пер-Рамсес",
+      "Гиза",
+      "Танис",
+      "Ахетатон",
+      "Гиераконполь",
+      "Абидос",
+      "Асьют",
+      "Аварис",
+      "Эдфу",
+      "Гермополь",
+      "Сива"
+    ]
+  },
+  {
+    "name": "Гунны",
+    "leaderName": "Аттила",
+    "adjective": [
+      "гуннский"
+    ],
+    "startBias": [
+      "Plains",
+      "Avoid [Forest]"
+    ],
+    "preferredVictoryType": "Domination",
+    "startIntroPart1": "Behold Attila, scourge of nations!",
+    "startIntroPart2": "Ride across the steppe and take what is yours.",
+    "declaringWar": "My horsemen are already at your gates!",
+    "attacked": "Fool! You will not live to regret this.",
+    "defeated": "The steppe is silent now...",
+    "introduction": "I am Attila. Pay tribute, or be trampled.",
+    "neutralHello": "Make it quick.",
+    "hateHello": "Your cities will burn.",
+    "tradeRequest": "Fine, a deal that favors both. For now.",
+    "outerColor": [
+      110,
+      70,
+      30
+    ],
+    "innerColor": [
+      255,
+      180,
+      0
+    ],
+    "uniqueName": "Бич Божий",
+    "uniques": [
+      "[1] Movement <for [Mounted] units>",
+      "Earn [50]% of killed [Military] unit's [Cost] as [Gold]",
+      "[+15]% Strength <when attacking>",
+      "[+1 Production] from [Plains] tiles [in all cities]",
+      "[1] Sight <for [Mounted] units>"
+    ],
+    "cities": [
+      "Этцельбург",
+      "Хуннивар",
+      "Тиса",
+      "Маргус",
+      "Сингидунум",
+      "Наисс",
+      "Сирмий",
+      "Аквинк",
+      "Карнунт",
+      "Сегед",
+      "Буда",
+      "Эгер"
+    ]
+  },
+  {
+    "name": "Франция",
+    "leaderName": "Наполеон",
+    "adjective": [
+      "французский"
+    ],
+    "startBias": [
+      "Coast",
+      "Avoid [Tundra]"
+    ],
+    "preferredVictoryType": "Cultural",
+    "startIntroPart1": "Bonjour, Emperor Napoleon! France awaits your command.",
+    "startIntroPart2": "Bring glory, art and the Code to all of Europe.",
+    "declaringWar": "France declares war. Prepare yourself!",
+    "attacked": "You will regret this insult to France!",
+    "defeated": "Waterloo... again.",
+    "introduction": "I am Napoleon. History will remember this meeting.",
+    "neutralHello": "Bonjour.",
+    "hateHello": "Away with you!",
+    "tradeRequest": "Mon ami, a proposition.",
+    "outerColor": [
+      10,
+      40,
+      140
+    ],
+    "innerColor": [
+      255,
+      255,
+      255
+    ],
+    "uniqueName": "Великая армия и салоны",
+    "uniques": [
+      "[+2 Culture] [in capital]",
+      "[+20]% Production when constructing [Culture] buildings [in all cities]",
+      "[+15]% Strength <when fighting in [Foreign Land] tiles>",
+      "[+1 Culture] from [Coastal] tiles [in all cities]",
+      "[+25]% Production when constructing [Siege] units [in all cities]",
+      "[-25]% Culture cost of adopting new Policies"
+    ],
+    "cities": [
+      "Париж",
+      "Орлеан",
+      "Лион",
+      "Труа",
+      "Тур",
+      "Марсель",
+      "Шартр",
+      "Авиньон",
+      "Руан",
+      "Гренобль",
+      "Дижон",
+      "Амьен",
+      "Шербур",
+      "Пуатье",
+      "Тулуза",
+      "Страсбург",
+      "Бордо",
+      "Нант",
+      "Лилль",
+      "Брест"
+    ]
+  },
+  {
+    "name": "Македония",
+    "leaderName": "Александр Великий",
+    "adjective": [
+      "македонский"
+    ],
+    "startBias": [
+      "Plains",
+      "Coast"
+    ],
+    "preferredVictoryType": "Domination",
+    "startIntroPart1": "Greetings, Alexander of Macedon!",
+    "startIntroPart2": "Carry the phalanx and the Hellenic banner to the edge of the world.",
+    "declaringWar": "The gods of Olympus favor Macedon. Prepare for battle!",
+    "attacked": "You will soon regret that.",
+    "defeated": "The conqueror of the world has been conquered...",
+    "introduction": "I am Alexander. All lands will bow to Macedon.",
+    "neutralHello": "Speak.",
+    "hateHello": "Your lands will be mine.",
+    "tradeRequest": "A trade between kings.",
+    "outerColor": [
+      140,
+      0,
+      30
+    ],
+    "innerColor": [
+      255,
+      230,
+      120
+    ],
+    "uniqueName": "Соратники царя",
+    "uniques": [
+      "[+3 Production] [in capital]",
+      "[+15]% Production when constructing [Military] units [in all cities]",
+      "Earn [50]% of killed [Military] unit's [Strength] as [Gold]",
+      "[+10]% Strength <when fighting in [Foreign Land] tiles>",
+      "All newly-trained [Warrior] units [in all cities] receive the [Лекари гипасписты] promotion",
+      "All newly-trained [Spearman] units [in all cities] receive the [Стена сарисс] promotion",
+      "All newly-trained [Horseman] units [in all cities] receive the [Атака соратников] promotion",
+      "All newly-trained [Swordsman] units [in all cities] receive the [Македонский удар] promotion",
+      "All newly-trained [Archer] units [in all cities] receive the [Критский стрелок] promotion",
+      "All newly-trained [Catapult] units [in all cities] receive the [Осадное искусство Пеллы] promotion"
+    ],
+    "cities": [
+      "Пелла",
+      "Эги",
+      "Амфиполь",
+      "Стагира",
+      "Фессалоники",
+      "Олинф",
+      "Пидна",
+      "Александрия Эсхата",
+      "Александрия Троадская",
+      "Дион",
+      "Верия",
+      "Эдесса"
+    ]
+  },
+  {
+    "name": "Шумер",
+    "leaderName": "Гильгамеш",
+    "adjective": [
+      "шумерский"
+    ],
+    "startBias": [
+      "River",
+      "Desert"
+    ],
+    "preferredVictoryType": "Cultural",
+    "startIntroPart1": "Greetings, Gilgamesh, king of Uruk!",
+    "startIntroPart2": "Raise the first cities, the first walls and the first written laws of civilization.",
+    "declaringWar": "Enlil himself demands your destruction!",
+    "attacked": "You dare attack Uruk?",
+    "defeated": "Even Uruk's walls could not hold...",
+    "introduction": "I am Gilgamesh, king of Uruk, two-thirds god.",
+    "neutralHello": "What do you want?",
+    "hateHello": "You will be forgotten.",
+    "tradeRequest": "My scribes will record this agreement.",
+    "outerColor": [
+      200,
+      110,
+      20
+    ],
+    "innerColor": [
+      20,
+      50,
+      110
+    ],
+    "uniqueName": "Эпос о Гильгамеше",
+    "uniques": [
+      "[+2 Food] [in capital]",
+      "[+2 Science] [in capital]",
+      "[+25]% [Culture] [in capital]",
+      "[+25]% Production when constructing [Worker] units [in all cities]",
+      "[+1 Production] from [Desert] tiles [in all cities]",
+      "[+1 Food] from [Fresh Water] tiles [in all cities]",
+      "[+2 Science] [in all cities connected to capital]",
+      "Earn [25]% of killed [Military] unit's [Cost] as [Culture]",
+      "[+15]% Strength <when fighting in [Friendly Land] tiles>"
+    ],
+    "cities": [
+      "Урук",
+      "Ур",
+      "Ниппур",
+      "Лагаш",
+      "Эриду",
+      "Киш",
+      "Умма",
+      "Адаб",
+      "Исин",
+      "Ларса",
+      "Шуруппак",
+      "Аккад",
+      "Гирсу",
+      "Забала",
+      "Бад-тибира",
+      "Каркар",
+      "Кисурра",
+      "Сиппар-Шумерский"
+    ]
+  },
+  {
+    "name": "Древняя Греция",
+    "leaderName": "Перикл",
+    "adjective": [
+      "греческий"
+    ],
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Cultural",
+    "startIntroPart1": "Greetings, Pericles, first citizen of Athens!",
+    "startIntroPart2": "Fill the polis with philosophy, theater and democracy.",
+    "declaringWar": "Sparta and Athens will see you fall!",
+    "attacked": "You will regret this insult to Hellas!",
+    "defeated": "The Golden Age has ended...",
+    "introduction": "I am Pericles of Athens. Let us speak as free men.",
+    "neutralHello": "Well met.",
+    "hateHello": "You are no friend of Hellas.",
+    "tradeRequest": "Perhaps a mutually beneficial trade.",
+    "outerColor": [
+      30,
+      110,
+      200
+    ],
+    "innerColor": [
+      255,
+      255,
+      255
+    ],
+    "uniqueName": "Эллинский союз",
+    "uniques": [
+      "[+2 Science] [in capital]",
+      "[-10]% Culture cost of adopting new Policies",
+      "[+10]% Strength <when fighting in [Coastal] tiles>",
+      "[+1 Culture] from [Hill] tiles [in all cities]",
+      "[+10]% [Culture] [in all cities]"
+    ],
+    "cities": [
+      "Афины",
+      "Спарта",
+      "Коринф",
+      "Фивы",
+      "Аргос",
+      "Дельфы",
+      "Олимпия",
+      "Мегары",
+      "Сиракузы",
+      "Эфес",
+      "Милет",
+      "Родос",
+      "Марафон",
+      "Делос"
+    ]
+  },
+  {
+    "name": "Великобритания",
+    "leaderName": "Королева Виктория",
+    "adjective": [
+      "британский"
+    ],
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Domination",
+    "startIntroPart1": "Greetings, Your Majesty Queen Victoria!",
+    "startIntroPart2": "Let the Royal Navy and your empire span the globe.",
+    "declaringWar": "The empire on which the sun never sets declares war!",
+    "attacked": "This is an outrage against the Crown!",
+    "defeated": "The empire has fallen.",
+    "introduction": "I am Victoria, Queen and Empress.",
+    "neutralHello": "Good day.",
+    "hateHello": "We are not amused.",
+    "tradeRequest": "A fair trade, I propose.",
+    "outerColor": [
+      180,
+      30,
+      30
+    ],
+    "innerColor": [
+      255,
+      255,
+      255
+    ],
+    "uniqueName": "Британский мир",
+    "uniques": [
+      "[1] Movement <for [Water] units>",
+      "[+15]% Production when constructing [Water] units [in all cities]",
+      "[+2 Gold] [in capital]",
+      "[+1 Gold] from [Ocean] tiles [in all cities]",
+      "[+10]% Strength <when fighting in [Foreign Land] tiles>",
+      "[+10]% [Production] [in all cities] <starting from the [Medieval era]>",
+      "[+10]% [Production] [in all cities] <starting from the [Renaissance era]>",
+      "[+10]% [Production] [in all cities] <starting from the [Industrial era]>",
+      "[+10]% [Production] [in all cities] <starting from the [Modern era]>",
+      "[+10]% [Production] [in all cities] <starting from the [Postmodern era]>"
+    ],
+    "cities": [
+      "Лондон",
+      "Ливерпуль",
+      "Манчестер",
+      "Бирмингем",
+      "Бристоль",
+      "Йорк",
+      "Эдинбург",
+      "Кардифф",
+      "Плимут",
+      "Портсмут",
+      "Дувр",
+      "Лидс",
+      "Саутгемптон",
+      "Глазго",
+      "Белфаст"
+    ]
+  },
+  {
+    "name": "Османская империя",
+    "leaderName": "Сулейман Великолепный",
+    "adjective": [
+      "османский"
+    ],
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Domination",
+    "startIntroPart1": "Greetings, Suleiman, Sultan of the Ottoman Empire!",
+    "startIntroPart2": "Let your janissaries and fleets carry the crescent across three continents.",
+    "declaringWar": "Your lands will fall to the Sublime Porte!",
+    "attacked": "You dare attack the Sultan of Sultans?",
+    "defeated": "The empire fades into history...",
+    "introduction": "I am Suleiman. The Sublime Porte welcomes you.",
+    "neutralHello": "Speak, and be heard.",
+    "hateHello": "You have offended the Sultan.",
+    "tradeRequest": "The Porte proposes a trade.",
+    "outerColor": [
+      20,
+      120,
+      70
+    ],
+    "innerColor": [
+      255,
+      255,
+      255
+    ],
+    "uniqueName": "Высокая Порта",
+    "uniques": [
+      "[+15]% Strength <when attacking>",
+      "[+15]% Strength <for [Siege] units>",
+      "[+3 Gold] [in capital]",
+      "[+1 Faith] [in all cities with a garrison]",
+      "[+10]% [Gold] [in all cities]"
+    ],
+    "cities": [
+      "Стамбул",
+      "Эдирне",
+      "Анкара",
+      "Бурса",
+      "Конья",
+      "Самсун",
+      "Измир",
+      "Трабзон",
+      "Адана",
+      "Анталья",
+      "Сивас",
+      "Кайсери",
+      "Багдад",
+      "Дамаск",
+      "Каир"
+    ]
+  }
+]

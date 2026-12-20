@@ -1,0 +1,828 @@
+[
+  {
+    "name": "Государственное управление",
+    "era": "Ancient era",
+    "uniques": [
+      "[+2 Production] [in capital]",
+      "[+1 Culture] [in capital]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Начальный этап. Столичная канцелярия: +2 производства и +1 культуры в столице."
+      }
+    ],
+    "policies": [
+      {
+        "name": "Писцы и архивы",
+        "row": 1,
+        "column": 2,
+        "uniques": [
+          "[-10]% maintenance cost for [All] buildings [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 1. Учёт и отчётность: расходы на содержание зданий -10%."
+          }
+        ]
+      },
+      {
+        "name": "Имперские дороги",
+        "row": 1,
+        "column": 4,
+        "uniques": [
+          "Can build [All Road] improvements at a [+25]% rate",
+          "[-10]% Gold cost of acquiring tiles [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 1. Дороги строятся на 25% быстрее, покупка клеток дешевле на 10%."
+          }
+        ]
+      },
+      {
+        "name": "Централизация",
+        "row": 2,
+        "column": 2,
+        "uniques": [
+          "[+10]% Production when constructing [Buildings] buildings [in all cities]",
+          "[+2 Gold] [in capital]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 2 (специализация). Здания строятся на 10% быстрее, столица приносит +2 золота."
+          }
+        ],
+        "requires": [
+          "Писцы и архивы"
+        ]
+      },
+      {
+        "name": "Местное самоуправление",
+        "row": 2,
+        "column": 4,
+        "uniques": [
+          "[-15]% Culture cost of natural border growth [in all cities]",
+          "[+1 Culture] [in all cities with a garrison]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 2 (специализация). Границы растут дешевле на 15%, города с гарнизоном дают +1 культуры."
+          }
+        ],
+        "requires": [
+          "Имперские дороги"
+        ]
+      },
+      {
+        "name": "Имперская администрация",
+        "row": 3,
+        "column": 3,
+        "uniques": [
+          "[-10]% Culture cost of adopting new Policies",
+          "[+1 Culture] [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 3 (доктрина). Новые институты дешевле на 10%, каждый город даёт +1 культуры."
+          }
+        ],
+        "requires": [
+          "Централизация",
+          "Местное самоуправление"
+        ]
+      },
+      {
+        "name": "Государственное управление Complete",
+        "uniques": [
+          "[+1 Production, +1 Gold] [in all cities with a garrison]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Завершение ветви. Города с гарнизоном дают +1 производства и +1 золота."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Экономическая система",
+    "era": "Classical era",
+    "uniques": [
+      "[+2 Gold] [in capital]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Начальный этап. Торговая палата: +2 золота в столице."
+      }
+    ],
+    "policies": [
+      {
+        "name": "Чеканка монеты",
+        "row": 1,
+        "column": 2,
+        "uniques": [
+          "[+1 Gold] from all [Market] buildings"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 1. Каждый рынок даёт +1 золота."
+          }
+        ]
+      },
+      {
+        "name": "Налоговая реформа",
+        "row": 1,
+        "column": 4,
+        "uniques": [
+          "[+15]% [Gold] [in capital]",
+          "[+10]% Gold from Great Merchant trade missions"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 1. +15% золота в столице, +10% золота от торговых миссий."
+          }
+        ]
+      },
+      {
+        "name": "Банковское дело",
+        "row": 2,
+        "column": 2,
+        "uniques": [
+          "[+1 Gold] from all [Bank] buildings",
+          "[+10]% Production when constructing [Bank] buildings [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 2 (специализация). Каждый банк даёт +1 золота, банки строятся на 10% быстрее."
+          }
+        ],
+        "requires": [
+          "Чеканка монеты"
+        ]
+      },
+      {
+        "name": "Торговые гильдии",
+        "row": 2,
+        "column": 4,
+        "uniques": [
+          "[Gold] cost of purchasing items in cities [-10]%"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 2 (специализация). Покупка за золото дешевле на 10%."
+          }
+        ],
+        "requires": [
+          "Налоговая реформа"
+        ]
+      },
+      {
+        "name": "Национальный банк",
+        "row": 3,
+        "column": 3,
+        "uniques": [
+          "Gain [150] [Gold]",
+          "[Gold] cost of purchasing [Buildings] buildings [-10]%"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 3 (доктрина). Единовременно +150 золота, покупка зданий дешевле ещё на 10%."
+          }
+        ],
+        "requires": [
+          "Банковское дело",
+          "Торговые гильдии"
+        ]
+      },
+      {
+        "name": "Экономическая система Complete",
+        "uniques": [
+          "[+1 Gold] [in all cities]",
+          "[+10]% [Gold] [in all cities with a [Bank]]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Завершение ветви. +1 золота в каждом городе и +10% золота в городах с банком."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Военная доктрина",
+    "era": "Ancient era",
+    "uniques": [
+      "[2] Unit Supply"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Начальный этап. Военный совет: лимит армии +2."
+      }
+    ],
+    "policies": [
+      {
+        "name": "Воинская повинность",
+        "row": 1,
+        "column": 2,
+        "uniques": [
+          "New [Military] units start with [5] XP [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 1. Новые военные юниты начинают с 5 опыта."
+          }
+        ]
+      },
+      {
+        "name": "Полевые лагеря",
+        "row": 1,
+        "column": 4,
+        "uniques": [
+          "[5] HP when healing"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 1. Юниты лечатся на 5 HP быстрее."
+          }
+        ]
+      },
+      {
+        "name": "Школа командиров",
+        "row": 2,
+        "column": 2,
+        "uniques": [
+          "[+25]% XP gained from combat",
+          "[Great General] is earned [+25]% faster"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 2 (специализация). +25% опыта в бою, полководцы появляются на 25% быстрее."
+          }
+        ],
+        "requires": [
+          "Воинская повинность"
+        ]
+      },
+      {
+        "name": "Снабжение армии",
+        "row": 2,
+        "column": 4,
+        "uniques": [
+          "[2] Unit Supply",
+          "[-15]% maintenance costs"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 2 (специализация). Лимит армии +2, содержание юнитов -15%."
+          }
+        ],
+        "requires": [
+          "Полевые лагеря"
+        ]
+      },
+      {
+        "name": "Профессиональная армия",
+        "row": 3,
+        "column": 3,
+        "uniques": [
+          "[+5]% Strength <for [Military] units>",
+          "[-20]% Gold cost of upgrading"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 3 (доктрина). +5% силы военных юнитов, улучшение юнитов дешевле на 20%."
+          }
+        ],
+        "requires": [
+          "Школа командиров",
+          "Снабжение армии"
+        ]
+      },
+      {
+        "name": "Военная доктрина Complete",
+        "uniques": [
+          "Free [Great General] appears",
+          "[+10]% XP gained from combat"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Завершение ветви. Появляется бесплатный полководец (правитель вашей нации), опыт в бою +10%."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Научная мысль",
+    "era": "Medieval era",
+    "uniques": [
+      "[+2 Science] [in capital]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Начальный этап. Учёные коллегии: +2 науки в столице."
+      }
+    ],
+    "policies": [
+      {
+        "name": "Школы и скриптории",
+        "row": 1,
+        "column": 2,
+        "uniques": [
+          "[+10]% Production when constructing [Library] buildings [in all cities]",
+          "[-10]% maintenance cost for [Science] buildings [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 1. Библиотеки строятся на 10% быстрее, научные здания дешевле в содержании."
+          }
+        ]
+      },
+      {
+        "name": "Покровительство учёным",
+        "row": 1,
+        "column": 4,
+        "uniques": [
+          "[+10]% [Science] [in capital]",
+          "[Great Scientist] is earned [+20]% faster"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 1. +10% науки в столице, великие учёные появляются на 20% быстрее."
+          }
+        ]
+      },
+      {
+        "name": "Университетская система",
+        "row": 2,
+        "column": 2,
+        "uniques": [
+          "[+1 Science] from all [University] buildings",
+          "[+10]% Production when constructing [University] buildings [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 2 (специализация). Каждый университет даёт +1 науки."
+          }
+        ],
+        "requires": [
+          "Школы и скриптории"
+        ]
+      },
+      {
+        "name": "Научные академии",
+        "row": 2,
+        "column": 4,
+        "uniques": [
+          "[+15]% Great Person generation [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 2 (специализация). Великие люди появляются на 15% быстрее."
+          }
+        ],
+        "requires": [
+          "Покровительство учёным"
+        ]
+      },
+      {
+        "name": "Эмпирический метод",
+        "row": 3,
+        "column": 3,
+        "uniques": [
+          "[+5]% [Science] [in all cities]",
+          "[-5]% Science cost of researching new Technologies"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 3 (доктрина). +5% науки во всех городах, технологии дешевле на 5%."
+          }
+        ],
+        "requires": [
+          "Университетская система",
+          "Научные академии"
+        ]
+      },
+      {
+        "name": "Научная мысль Complete",
+        "uniques": [
+          "Free [Great Scientist] appears",
+          "[+1 Science] [in all cities with a [University]]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Завершение ветви. Бесплатный великий учёный и +1 науки в городах с университетом."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Культурное наследие",
+    "era": "Classical era",
+    "uniques": [
+      "[+2 Culture] [in capital]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Начальный этап. Национальный эпос: +2 культуры в столице."
+      }
+    ],
+    "policies": [
+      {
+        "name": "Монументальное зодчество",
+        "row": 1,
+        "column": 2,
+        "uniques": [
+          "[-10]% maintenance cost for [Culture] buildings [in all cities]",
+          "[+10]% Production when constructing [Monument] buildings [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 1. Культурные здания дешевле в содержании, монументы строятся быстрее."
+          }
+        ]
+      },
+      {
+        "name": "Литература и театр",
+        "row": 1,
+        "column": 4,
+        "uniques": [
+          "[+15]% Great Person generation [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 1. Великие люди появляются на 15% быстрее."
+          }
+        ]
+      },
+      {
+        "name": "Музеи и коллекции",
+        "row": 2,
+        "column": 2,
+        "uniques": [
+          "[+1 Culture] from all [Culture] buildings"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 2 (специализация). Каждое культурное здание даёт +1 культуры."
+          }
+        ],
+        "requires": [
+          "Монументальное зодчество"
+        ]
+      },
+      {
+        "name": "Памятники эпох",
+        "row": 2,
+        "column": 4,
+        "uniques": [
+          "[+1 Culture] from all [World Wonder] buildings"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 2 (специализация). Каждое мировое чудо даёт +1 культуры."
+          }
+        ],
+        "requires": [
+          "Литература и театр"
+        ]
+      },
+      {
+        "name": "Золотой век искусств",
+        "row": 3,
+        "column": 3,
+        "uniques": [
+          "Empire enters a [5]-turn Golden Age",
+          "[+10]% Golden Age length"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 3 (доктрина). Немедленно наступает золотой век на 5 ходов, золотые века длиннее на 10%."
+          }
+        ],
+        "requires": [
+          "Музеи и коллекции",
+          "Памятники эпох"
+        ]
+      },
+      {
+        "name": "Культурное наследие Complete",
+        "uniques": [
+          "Free Great Person",
+          "[+10]% [Culture] [in capital]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Завершение ветви. Бесплатный великий человек и +10% культуры в столице."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Внешняя политика",
+    "era": "Medieval era",
+    "uniques": [
+      "Gifts of Gold to City-States generate [+25]% more Influence"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Начальный этап. Посольства: подарки золота городам-государствам дают на 25% больше влияния."
+      }
+    ],
+    "policies": [
+      {
+        "name": "Дипломатический корпус",
+        "row": 1,
+        "column": 2,
+        "uniques": [
+          "Resting point for Influence with City-States is increased by [5]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 1. Влияние на города-государства держится выше на 5."
+          }
+        ]
+      },
+      {
+        "name": "Торговые миссии",
+        "row": 1,
+        "column": 4,
+        "uniques": [
+          "[+20]% Gold from Great Merchant trade missions",
+          "[+1 Gold] [in all coastal cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 1. +20% золота от торговых миссий, +1 золота в прибрежных городах."
+          }
+        ]
+      },
+      {
+        "name": "Союзные договоры",
+        "row": 2,
+        "column": 2,
+        "uniques": [
+          "Allied City-States provide [Gold] equal to [+10]% of what they produce for themselves"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 2 (специализация). Союзные города-государства дают золото (10% их дохода)."
+          }
+        ],
+        "requires": [
+          "Дипломатический корпус"
+        ]
+      },
+      {
+        "name": "Международная торговля",
+        "row": 2,
+        "column": 4,
+        "uniques": [
+          "[+2 Gold] [in all cities with a [Harbor]]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 2 (специализация). Порты дают +2 золота."
+          }
+        ],
+        "requires": [
+          "Торговые миссии"
+        ]
+      },
+      {
+        "name": "Система союзов",
+        "row": 3,
+        "column": 3,
+        "uniques": [
+          "City-State Influence recovers at twice the normal rate"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 3 (доктрина). Влияние на города-государства восстанавливается вдвое быстрее."
+          }
+        ],
+        "requires": [
+          "Союзные договоры",
+          "Международная торговля"
+        ]
+      },
+      {
+        "name": "Внешняя политика Complete",
+        "uniques": [
+          "Allied City-States will occasionally gift Great People",
+          "[+1 Happiness] [in capital]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Завершение ветви. Союзники иногда дарят великих людей, +1 счастья в столице."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Социальное устройство",
+    "era": "Classical era",
+    "uniques": [
+      "[+3 Happiness] [in capital]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Начальный этап. Общинный уклад: +3 счастья в столице."
+      }
+    ],
+    "policies": [
+      {
+        "name": "Продовольственные запасы",
+        "row": 1,
+        "column": 2,
+        "uniques": [
+          "[+1 Food] from [Farm] tiles [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 1. Фермы дают +1 еды."
+          }
+        ]
+      },
+      {
+        "name": "Общественные игры",
+        "row": 1,
+        "column": 4,
+        "uniques": [
+          "[+1 Happiness] [in all cities with a [Temple]]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 1. Города с храмом дают +1 счастья."
+          }
+        ]
+      },
+      {
+        "name": "Здравоохранение",
+        "row": 2,
+        "column": 2,
+        "uniques": [
+          "[+15]% growth [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 2 (специализация). Города растут на 15% быстрее."
+          }
+        ],
+        "requires": [
+          "Продовольственные запасы"
+        ]
+      },
+      {
+        "name": "Общественный порядок",
+        "row": 2,
+        "column": 4,
+        "uniques": [
+          "[+1 Happiness] [in all cities with a garrison]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 2 (специализация). Города с гарнизоном дают +1 счастья."
+          }
+        ],
+        "requires": [
+          "Общественные игры"
+        ]
+      },
+      {
+        "name": "Государство благосостояния",
+        "row": 3,
+        "column": 3,
+        "uniques": [
+          "[+1 Food] per [10] population [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 3 (доктрина). +1 еды за каждые 10 жителей города."
+          }
+        ],
+        "requires": [
+          "Здравоохранение",
+          "Общественный порядок"
+        ]
+      },
+      {
+        "name": "Социальное устройство Complete",
+        "uniques": [
+          "[+10]% growth [in all cities]",
+          "[+2 Happiness] [in capital]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Завершение ветви. Рост +10% и +2 счастья в столице."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Индустриализация",
+    "era": "Industrial era",
+    "uniques": [
+      "[+3 Production] [in capital]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Начальный этап. Паровая энергия: +3 производства в столице."
+      }
+    ],
+    "policies": [
+      {
+        "name": "Фабричное производство",
+        "row": 1,
+        "column": 2,
+        "uniques": [
+          "[+1 Production] from all [Factory] buildings"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 1. Каждая фабрика даёт +1 производства."
+          }
+        ]
+      },
+      {
+        "name": "Железные дороги",
+        "row": 1,
+        "column": 4,
+        "uniques": [
+          "Can build [All Road] improvements at a [+50]% rate",
+          "[+1 Production] from [Mine] tiles [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 1. Дороги строятся на 50% быстрее, шахты дают +1 производства."
+          }
+        ]
+      },
+      {
+        "name": "Массовое производство",
+        "row": 2,
+        "column": 2,
+        "uniques": [
+          "[+10]% [Production] [in all cities with a [Factory]]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 2 (специализация). Города с фабрикой дают +10% производства."
+          }
+        ],
+        "requires": [
+          "Фабричное производство"
+        ]
+      },
+      {
+        "name": "Городская инфраструктура",
+        "row": 2,
+        "column": 4,
+        "uniques": [
+          "[+1 Production] from all [Workshop] buildings"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 2 (специализация). Каждая мастерская даёт +1 производства."
+          }
+        ],
+        "requires": [
+          "Железные дороги"
+        ]
+      },
+      {
+        "name": "Конвейер",
+        "row": 3,
+        "column": 3,
+        "uniques": [
+          "[+5]% [Production] [in all cities]"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Этап 3 (доктрина). +5% производства во всех городах."
+          }
+        ],
+        "requires": [
+          "Массовое производство",
+          "Городская инфраструктура"
+        ]
+      },
+      {
+        "name": "Индустриализация Complete",
+        "uniques": [
+          "[+1 Production] [in all cities]",
+          "[Gold] cost of purchasing [Factory] buildings [-20]%"
+        ],
+        "civilopediaText": [
+          {
+            "text": "Завершение ветви. +1 производства в каждом городе, фабрики дешевле при покупке на 20%."
+          }
+        ]
+      }
+    ]
+  }
+]
