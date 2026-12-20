@@ -210,11 +210,11 @@
     "name": "Дары паломников",
     "type": "Founder",
     "uniques": [
-      "[+20 Gold, +5 Faith] when a city adopts this religion for the first time"
+      "[+40 Gold, +15 Faith] when a city adopts this religion for the first time"
     ],
     "civilopediaText": [
       {
-        "text": "Каждый новый город, принявший религию, приносит 20 золота и 5 веры."
+        "text": "Каждый новый город, принявший религию, приносит 40 золота и 15 веры."
       }
     ]
   },
@@ -222,11 +222,11 @@
     "name": "Свет просвещения",
     "type": "Founder",
     "uniques": [
-      "[+25 Science] when a city adopts this religion for the first time"
+      "[+50 Science] when a city adopts this religion for the first time"
     ],
     "civilopediaText": [
       {
-        "text": "Каждый новый город, принявший религию, приносит 25 науки."
+        "text": "Каждый новый город, принявший религию, приносит 50 науки."
       }
     ]
   },
@@ -247,11 +247,11 @@
     "name": "Дипломатия веры",
     "type": "Founder",
     "uniques": [
-      "Resting point for Influence with City-States following this religion [10]"
+      "Resting point for Influence with City-States following this religion [25]"
     ],
     "civilopediaText": [
       {
-        "text": "Влияние на города-государства, исповедующие религию, держится выше на 10."
+        "text": "Влияние на города-государства, исповедующие религию, держится выше на 25."
       }
     ]
   },
@@ -405,13 +405,13 @@
     "name": "Военные поселенцы",
     "type": "Follower",
     "uniques": [
-      "[+1 Production] from [Каструм] tiles [in cities following this religion]",
-      "[+1 Production] from [Военная колония] tiles [in cities following this religion]",
-      "[+1 Production] from [Степной стан] tiles [in cities following this religion]"
+      "[+2 Production] from [Каструм] tiles [in cities following this religion]",
+      "[+2 Production] from [Военная колония] tiles [in cities following this religion]",
+      "[+2 Production] from [Степной стан] tiles [in cities following this religion]"
     ],
     "civilopediaText": [
       {
-        "text": "Каструм, Военная колония и Степной стан дают +1 производства."
+        "text": "Каструм, Военная колония и Степной стан дают +2 производства."
       }
     ]
   },
@@ -571,11 +571,11 @@
     "name": "Мученики веры",
     "type": "Follower",
     "uniques": [
-      "Earn [30]% of [Military] unit's [Cost] as [Faith] when killed within 4 tiles of a city following this religion"
+      "Earn [60]% of [Military] unit's [Cost] as [Faith] when killed within 4 tiles of a city following this religion"
     ],
     "civilopediaText": [
       {
-        "text": "Гибель военных юнитов у ваших городов веры приносит веру (30% стоимости)."
+        "text": "Гибель военных юнитов у ваших городов веры приносит веру (60% стоимости)."
       }
     ]
   },
@@ -583,13 +583,13 @@
     "name": "Придворные таинства",
     "type": "Follower",
     "uniques": [
-      "[+2 Culture] from all [Салон] buildings",
-      "[+2 Gold] from all [Высокая казна] buildings",
+      "[+2 Culture] from all [Culture] buildings",
+      "[+2 Gold] from all [Market] buildings",
       "[+1 Culture] from [Королевский замок] tiles [in cities following this religion]"
     ],
     "civilopediaText": [
       {
-        "text": "Салон +2 культуры, Высокая казна +2 золота, Королевский замок +1 культуры."
+        "text": "Культура от всех зданий культуры и золото от всех рынков; королевские замки дают дополнительную культуру."
       }
     ]
   },
@@ -621,12 +621,12 @@
     "name": "Миссионерские школы",
     "type": "Enhancer",
     "uniques": [
-      "May buy [Missionary] units with [Gold] for [3] times their normal Production cost",
-      "[+10]% Spread Religion Strength"
+      "May buy [Missionary] units with [Gold] for [2] times their normal Production cost",
+      "[+25]% Spread Religion Strength"
     ],
     "civilopediaText": [
       {
-        "text": "Миссионеров можно покупать за золото, сила проповеди +10%."
+        "text": "Миссионеров можно покупать за золото, сила проповеди +25%."
       }
     ]
   },
@@ -634,12 +634,12 @@
     "name": "Орден инквизиторов",
     "type": "Enhancer",
     "uniques": [
-      "May buy [Inquisitor] units with [Faith] for [2] times their normal Production cost",
-      "[+10]% maintenance costs"
+      "May buy [Inquisitor] units with [Faith] for [1] times their normal Production cost",
+      "[-10]% maintenance costs"
     ],
     "civilopediaText": [
       {
-        "text": "Инквизиторов можно покупать за веру, но содержание юнитов +10%."
+        "text": "Инквизиторов можно покупать за веру, содержание юнитов дешевле на 10%."
       }
     ]
   },
@@ -647,12 +647,12 @@
     "name": "Торговые миссии веры",
     "type": "Enhancer",
     "uniques": [
-      "[+20 Gold] when a city adopts this religion for the first time",
-      "[+20]% Natural religion spread [in all cities]"
+      "[+40 Gold] when a city adopts this religion for the first time",
+      "[+35]% Natural religion spread [in all cities]"
     ],
     "civilopediaText": [
       {
-        "text": "20 золота за каждый новый город веры, естественное распространение +20%."
+        "text": "40 золота за каждый новый город веры, естественное распространение +35%."
       }
     ]
   },
@@ -660,12 +660,12 @@
     "name": "Священная война",
     "type": "Enhancer",
     "uniques": [
-      "[+5]% Strength <when fighting in [Foreign Land] tiles>",
-      "[+10]% Spread Religion Strength"
+      "[+15]% Strength <when fighting in [Foreign Land] tiles>",
+      "[+25]% Spread Religion Strength"
     ],
     "civilopediaText": [
       {
-        "text": "+5% силы на чужой земле, сила проповеди +10%."
+        "text": "+15% силы на чужой земле, сила проповеди +25%."
       }
     ]
   },
@@ -686,11 +686,11 @@
     "name": "Священные книги",
     "type": "Enhancer",
     "uniques": [
-      "[-15]% Faith cost of generating Great Prophet equivalents"
+      "[-30]% Faith cost of generating Great Prophet equivalents"
     ],
     "civilopediaText": [
       {
-        "text": "Великие пророки обходятся на 15% дешевле."
+        "text": "Великие пророки обходятся на 30% дешевле."
       }
     ]
   },
@@ -698,11 +698,11 @@
     "name": "Посольства веры",
     "type": "Enhancer",
     "uniques": [
-      "Resting point for Influence with City-States following this religion [15]"
+      "Resting point for Influence with City-States following this religion [30]"
     ],
     "civilopediaText": [
       {
-        "text": "Влияние на города-государства веры держится выше на 15."
+        "text": "Влияние на города-государства веры держится выше на 30."
       }
     ]
   },

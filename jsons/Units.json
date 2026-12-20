@@ -461,6 +461,7 @@
     "cost": -1,
     "replaces": "Great General",
     "uniques": [
+      "Unbuildable",
       "Great Person - [War]",
       "Can build [Citadel] improvements on tiles",
       "[+15]% Strength bonus for [Military] units within [2] tiles",
@@ -476,6 +477,7 @@
     "cost": -1,
     "replaces": "Great General",
     "uniques": [
+      "Unbuildable",
       "Great Person - [War]",
       "Can build [Citadel] improvements on tiles",
       "[+15]% Strength bonus for [Military] units within [2] tiles",
@@ -491,6 +493,7 @@
     "cost": -1,
     "replaces": "Great General",
     "uniques": [
+      "Unbuildable",
       "Great Person - [War]",
       "Can build [Citadel] improvements on tiles",
       "[+15]% Strength bonus for [Military] units within [2] tiles",
@@ -506,6 +509,7 @@
     "cost": -1,
     "replaces": "Great General",
     "uniques": [
+      "Unbuildable",
       "Great Person - [War]",
       "Can build [Citadel] improvements on tiles",
       "[+15]% Strength bonus for [Military] units within [3] tiles",
@@ -521,6 +525,7 @@
     "cost": -1,
     "replaces": "Great General",
     "uniques": [
+      "Unbuildable",
       "Great Person - [War]",
       "Can build [Citadel] improvements on tiles",
       "[+10]% Strength bonus for [Military] units within [3] tiles",
@@ -536,6 +541,7 @@
     "cost": -1,
     "replaces": "Great General",
     "uniques": [
+      "Unbuildable",
       "Great Person - [War]",
       "Can build [Citadel] improvements on tiles",
       "[+15]% Strength bonus for [Military] units within [2] tiles",
@@ -550,6 +556,7 @@
     "cost": -1,
     "replaces": "Great General",
     "uniques": [
+      "Unbuildable",
       "Great Person - [War]",
       "Can build [Citadel] improvements on tiles",
       "[+30]% Strength bonus for [Mounted] units within [2] tiles",
@@ -565,6 +572,7 @@
     "cost": -1,
     "replaces": "Great General",
     "uniques": [
+      "Unbuildable",
       "Great Person - [War]",
       "Can build [Citadel] improvements on tiles",
       "Great General provides double combat bonus",
@@ -580,6 +588,7 @@
     "cost": -1,
     "replaces": "Great General",
     "uniques": [
+      "Unbuildable",
       "Great Person - [War]",
       "Can build [Citadel] improvements on tiles",
       "Great General provides double combat bonus",
@@ -596,6 +605,7 @@
     "cost": -1,
     "replaces": "Great General",
     "uniques": [
+      "Unbuildable",
       "Great Person - [War]",
       "Can build [Citadel] improvements on tiles",
       "[+15]% Strength bonus for [Military] units within [2] tiles",
@@ -612,6 +622,7 @@
     "cost": -1,
     "replaces": "Great General",
     "uniques": [
+      "Unbuildable",
       "Great Person - [War]",
       "Can build [Citadel] improvements on tiles",
       "[+15]% Strength bonus for [Military] units within [2] tiles",
@@ -627,6 +638,7 @@
     "cost": -1,
     "replaces": "Great General",
     "uniques": [
+      "Unbuildable",
       "Great Person - [War]",
       "Can build [Citadel] improvements on tiles",
       "[+10]% Strength bonus for [Military] units within [2] tiles",
@@ -642,6 +654,7 @@
     "cost": -1,
     "replaces": "Great General",
     "uniques": [
+      "Unbuildable",
       "Great Person - [War]",
       "Can build [Citadel] improvements on tiles",
       "[+15]% Strength bonus for [Military] units within [2] tiles",
