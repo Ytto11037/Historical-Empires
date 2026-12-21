@@ -6,10 +6,14 @@
       "Hill",
       "Plains"
     ],
-    "techRequired": "Agriculture",
+    "techRequired": "Masonry",
     "turnsToBuild": 6,
     "food": 1,
-    "science": 1
+    "science": 1,
+    "uniques": [
+      "Can only be built on [Marble] tiles",
+      "Improves [Marble] resource in this tile"
+    ]
   },
   {
     "name": "Андская терраса",
@@ -17,9 +21,13 @@
     "terrainsCanBeBuiltOn": [
       "Hill"
     ],
-    "techRequired": "Agriculture",
+    "techRequired": "Electricity",
     "turnsToBuild": 7,
-    "food": 2
+    "food": 2,
+    "uniques": [
+      "Can only be built on [Aluminum] tiles",
+      "Improves [Aluminum] resource in this tile"
+    ]
   },
   {
     "name": "Чинампа",
@@ -28,10 +36,14 @@
       "Grassland",
       "Jungle"
     ],
-    "techRequired": "Agriculture",
+    "techRequired": "Calendar",
     "turnsToBuild": 6,
     "food": 2,
-    "culture": 1
+    "culture": 1,
+    "uniques": [
+      "Can only be built on [Dyes] tiles",
+      "Improves [Dyes] resource in this tile"
+    ]
   },
   {
     "name": "Каструм",
@@ -41,10 +53,14 @@
       "Grassland",
       "Hill"
     ],
-    "techRequired": "Construction",
+    "techRequired": "Bronze Working",
     "turnsToBuild": 5,
     "production": 1,
-    "gold": 1
+    "gold": 1,
+    "uniques": [
+      "Can only be built on [Iron] tiles",
+      "Improves [Iron] resource in this tile"
+    ]
   },
   {
     "name": "Рисовое поле",
@@ -52,10 +68,14 @@
     "terrainsCanBeBuiltOn": [
       "Grassland"
     ],
-    "techRequired": "Agriculture",
+    "techRequired": "Calendar",
     "turnsToBuild": 5,
     "food": 1,
-    "production": 1
+    "production": 1,
+    "uniques": [
+      "Can only be built on [Sugar] tiles",
+      "Improves [Sugar] resource in this tile"
+    ]
   },
   {
     "name": "Нильское орошение",
@@ -64,10 +84,14 @@
       "Desert",
       "Plains"
     ],
-    "techRequired": "Agriculture",
+    "techRequired": "Mining",
     "turnsToBuild": 5,
     "food": 2,
-    "gold": 1
+    "gold": 1,
+    "uniques": [
+      "Can only be built on [Incense] tiles",
+      "Improves [Incense] resource in this tile"
+    ]
   },
   {
     "name": "Степной стан",
@@ -80,7 +104,11 @@
     "turnsToBuild": 5,
     "food": 1,
     "production": 1,
-    "gold": 1
+    "gold": 1,
+    "uniques": [
+      "Can only be built on [Horses] tiles",
+      "Improves [Horses] resource in this tile"
+    ]
   },
   {
     "name": "Королевский замок",
@@ -93,7 +121,11 @@
     "techRequired": "Chivalry",
     "turnsToBuild": 6,
     "culture": 2,
-    "gold": 1
+    "gold": 1,
+    "uniques": [
+      "Can only be built on [Wine] tiles",
+      "Improves [Wine] resource in this tile"
+    ]
   },
   {
     "name": "Военная колония",
@@ -103,11 +135,15 @@
       "Grassland",
       "Hill"
     ],
-    "techRequired": "Bronze Working",
+    "techRequired": "Iron Working",
     "turnsToBuild": 5,
     "production": 2,
     "gold": 1,
-    "culture": 1
+    "culture": 1,
+    "uniques": [
+      "Can only be built on [Horses] tiles",
+      "Improves [Horses] resource in this tile"
+    ]
   },
   {
     "name": "Оросительный канал",
@@ -116,10 +152,14 @@
       "Desert",
       "Plains"
     ],
-    "techRequired": "Agriculture",
+    "techRequired": "Pottery",
     "turnsToBuild": 5,
     "food": 2,
-    "production": 1
+    "production": 1,
+    "uniques": [
+      "Can only be built on [Wheat] tiles",
+      "Improves [Wheat] resource in this tile"
+    ]
   },
   {
     "name": "Оливковая роща",
@@ -128,11 +168,15 @@
       "Hill",
       "Plains"
     ],
-    "techRequired": "Pottery",
+    "techRequired": "Masonry",
     "turnsToBuild": 5,
     "food": 1,
     "gold": 1,
-    "culture": 1
+    "culture": 1,
+    "uniques": [
+      "Can only be built on [Marble] tiles",
+      "Improves [Marble] resource in this tile"
+    ]
   },
   {
     "name": "Колониальное поместье",
@@ -145,7 +189,11 @@
     "techRequired": "Navigation",
     "turnsToBuild": 6,
     "gold": 3,
-    "production": 1
+    "production": 1,
+    "uniques": [
+      "Can only be built on [Cotton] tiles",
+      "Improves [Cotton] resource in this tile"
+    ]
   },
   {
     "name": "Караван-сарай",
@@ -158,6 +206,10 @@
     "techRequired": "Currency",
     "turnsToBuild": 5,
     "gold": 2,
-    "culture": 1
+    "culture": 1,
+    "uniques": [
+      "Can only be built on [Iron] tiles",
+      "Improves [Iron] resource in this tile"
+    ]
   }
 ]

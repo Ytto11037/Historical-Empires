@@ -4,11 +4,11 @@
     "type": "Pantheon",
     "uniques": [
       "[+1 Food] from [River] tiles [in cities following this religion]",
-      "[+1 Culture] from [Висячий сад] tiles [in cities following this religion]"
+      "[+1 Culture] from [Marble] tiles [in cities following this religion]"
     ],
     "civilopediaText": [
       {
-        "text": "Культ речных богов: клетки у реки дают +1 еды, Висячие сады +1 культуры."
+        "text": "Речные города получают еду, а обработка мрамора приносит культуре дополнительную славу."
       }
     ]
   },
@@ -17,11 +17,11 @@
     "type": "Pantheon",
     "uniques": [
       "[+1 Production] from [Hill] tiles [in cities following this religion]",
-      "[+1 Food] from [Андская терраса] tiles [in cities following this religion]"
+      "[+1 Gold] from [Silver] tiles [in cities following this religion]"
     ],
     "civilopediaText": [
       {
-        "text": "Холмы дают +1 производства, Андские террасы +1 еды."
+        "text": "Холмы дают производство, а серебряные рудники — золото."
       }
     ]
   },
@@ -31,11 +31,11 @@
     "uniques": [
       "[+1 Production] from [Forest] tiles [in cities following this religion]",
       "[+1 Culture] from [Jungle] tiles [in cities following this religion]",
-      "[+1 Food] from [Чинампа] tiles [in cities following this religion]"
+      "[+1 Food] from [Bananas] tiles [in cities following this religion]"
     ],
     "civilopediaText": [
       {
-        "text": "Леса дают +1 производства, джунгли +1 культуры, чинампы +1 еды."
+        "text": "Леса дают производство, джунгли — культуру, а банановые рощи — еду."
       }
     ]
   },
@@ -43,12 +43,12 @@
     "name": "Страж рубежей",
     "type": "Pantheon",
     "uniques": [
-      "[+1 Production] from [Каструм] tiles [in cities following this religion]",
+      "[+1 Production] from [Iron] tiles [in cities following this religion]",
       "[+10]% Strength for cities"
     ],
     "civilopediaText": [
       {
-        "text": "Каструмы дают +1 производства, города защищаются на 10% сильнее."
+        "text": "Железо поддерживает ремесло, а города исповедующих религию получают +10% защиты."
       }
     ]
   },
@@ -56,12 +56,12 @@
     "name": "Дух рисовых полей",
     "type": "Pantheon",
     "uniques": [
-      "[+1 Food] from [Рисовое поле] tiles [in cities following this religion]",
+      "[+1 Food] from [Sugar] tiles [in cities following this religion]",
       "[+1 Food] in cities on [Fresh Water] tiles"
     ],
     "civilopediaText": [
       {
-        "text": "Рисовые поля дают +1 еды, города у пресной воды получают ещё +1 еды."
+        "text": "Плодородные поля и города у пресной воды дают дополнительную пищу."
       }
     ]
   },
@@ -69,12 +69,12 @@
     "name": "Хозяин разливов",
     "type": "Pantheon",
     "uniques": [
-      "[+1 Culture] from [Нильское орошение] tiles [in cities following this religion]",
+      "[+1 Culture] from [Desert] tiles [in cities following this religion]",
       "[+1 Gold] from [Desert] tiles [in cities following this religion]"
     ],
     "civilopediaText": [
       {
-        "text": "Нильское орошение даёт +1 культуры, пустыни +1 золота."
+        "text": "Пустыня приносит культуру и золото."
       }
     ]
   },
@@ -82,12 +82,12 @@
     "name": "Хозяин степей",
     "type": "Pantheon",
     "uniques": [
-      "[+1 Production] from [Степной стан] tiles [in cities following this religion]",
-      "[+1 Gold] from [Plains] tiles [in cities following this religion]"
+      "[+1 Production] from [Plains] tiles [in cities following this religion]",
+      "[+1 Gold] from [Horses] tiles [in cities following this religion]"
     ],
     "civilopediaText": [
       {
-        "text": "Степные станы дают +1 производства, равнины +1 золота."
+        "text": "Равнины дают производство, а кони — золото."
       }
     ]
   },
@@ -95,12 +95,12 @@
     "name": "Небесный двор",
     "type": "Pantheon",
     "uniques": [
-      "[+1 Culture] from [Королевский замок] tiles [in cities following this religion]",
+      "[+1 Culture] from all [World Wonder] buildings",
       "[+1 Happiness] [in cities following this religion]"
     ],
     "civilopediaText": [
       {
-        "text": "Королевские замки дают +1 культуры, города веры получают +1 счастья."
+        "text": "Чудеса света приносят культуру, а последователи получают счастье."
       }
     ]
   },
@@ -108,12 +108,12 @@
     "name": "Бог-воитель",
     "type": "Pantheon",
     "uniques": [
-      "[+1 Production] from [Военная колония] tiles [in cities following this religion]",
+      "[+1 Production] from all [Barracks] buildings",
       "New [Military] units start with [3] XP [in cities following this religion]"
     ],
     "civilopediaText": [
       {
-        "text": "Военные колонии дают +1 производства, новые военные юниты получают 3 опыта."
+        "text": "Казармы производят больше, а новые войска получают 3 опыта."
       }
     ]
   },
@@ -121,12 +121,12 @@
     "name": "Хозяин каналов",
     "type": "Pantheon",
     "uniques": [
-      "[+1 Production] from [Оросительный канал] tiles [in cities following this religion]",
+      "[+1 Production] from [River] tiles [in cities following this religion]",
       "[+1 Food] from [Desert] tiles [in cities following this religion]"
     ],
     "civilopediaText": [
       {
-        "text": "Оросительные каналы дают +1 производства, пустыни +1 еды."
+        "text": "Речные берега дают производство, пустыня — пищу."
       }
     ]
   },
@@ -134,12 +134,12 @@
     "name": "Дар оливы",
     "type": "Pantheon",
     "uniques": [
-      "[+1 Gold] from [Оливковая роща] tiles [in cities following this religion]",
+      "[+1 Gold] from [Wine] tiles [in cities following this religion]",
       "[+1 Faith] [in cities following this religion]"
     ],
     "civilopediaText": [
       {
-        "text": "Оливковые рощи дают +1 золота, города веры получают +1 веры."
+        "text": "Виноградники приносят золото, а города веры — дополнительную веру."
       }
     ]
   },
@@ -147,12 +147,12 @@
     "name": "Покровитель колоний",
     "type": "Pantheon",
     "uniques": [
-      "[+1 Gold] from [Колониальное поместье] tiles [in cities following this religion]",
+      "[+1 Gold] from each Trade Route",
       "[+10]% growth [in cities following this religion]"
     ],
     "civilopediaText": [
       {
-        "text": "Колониальные поместья дают +1 золота, города растут на 10% быстрее."
+        "text": "Торговые пути приносят золото, рост городов ускорен на 10%."
       }
     ]
   },
@@ -160,12 +160,12 @@
     "name": "Хранитель караванов",
     "type": "Pantheon",
     "uniques": [
-      "[+1 Gold] from [Караван-сарай] tiles [in cities following this religion]",
+      "[+1 Gold] from each Trade Route",
       "Can build [All Road] improvements at a [+25]% rate"
     ],
     "civilopediaText": [
       {
-        "text": "Караван-сараи дают +1 золота, дороги строятся на 25% быстрее."
+        "text": "Торговые пути дают золото, дороги строятся быстрее."
       }
     ]
   },
@@ -340,7 +340,7 @@
     ],
     "civilopediaText": [
       {
-        "text": "Содержание зданий -15%, библиотеки (и Эсагила, Эдубба) дают +1 культуры."
+        "text": "Содержание зданий дешевле на 15%, библиотеки дают +1 культуры."
       }
     ]
   },
@@ -349,12 +349,11 @@
     "type": "Follower",
     "uniques": [
       "[+1 Gold] from all [Market] buildings",
-      "[+1 Gold] from [Караван-сарай] tiles [in cities following this religion]",
-      "[+1 Gold] from [Колониальное поместье] tiles [in cities following this religion]"
+      "[+1 Gold] from each Trade Route"
     ],
     "civilopediaText": [
       {
-        "text": "Рынки (и Форум) дают +1 золота, Караван-сараи и Колониальные поместья +1 золота."
+        "text": "Рынки и торговые пути приносят дополнительное золото."
       }
     ]
   },
@@ -364,11 +363,11 @@
     "uniques": [
       "New [Military] units start with [5] XP [in cities following this religion]",
       "[+10]% Production when constructing [Military] units [in cities following this religion]",
-      "[+1 Production] from all [Царские казармы Пеллы] buildings"
+      "[+1 Production] from all [Barracks] buildings"
     ],
     "civilopediaText": [
       {
-        "text": "Новые военные юниты получают 5 опыта и строятся на 10% быстрее; Царские казармы Пеллы +1 производства."
+        "text": "Войска быстрее обучаются, дешевле строятся, а казармы производят больше."
       }
     ]
   },
@@ -377,14 +376,11 @@
     "type": "Follower",
     "uniques": [
       "[+1 Food] from all [Granary] buildings",
-      "[+1 Food] from [Андская терраса] tiles [in cities following this religion]",
-      "[+1 Food] from [Рисовое поле] tiles [in cities following this religion]",
-      "[+1 Food] from [Нильское орошение] tiles [in cities following this religion]",
-      "[+1 Food] from [Чинампа] tiles [in cities following this religion]"
+      "[+1 Food] from [Farm] tiles [in cities following this religion]"
     ],
     "civilopediaText": [
       {
-        "text": "Амбары (и Склад кульки) +1 еды; Андская терраса, Рисовое поле, Нильское орошение и Чинампа +1 еды."
+        "text": "Амбары и обрабатываемые фермы дают дополнительную пищу."
       }
     ]
   },
@@ -397,7 +393,7 @@
     ],
     "civilopediaText": [
       {
-        "text": "Университеты (и Академия Ханьлинь, Афинский Ликей) дают +1 науки и строятся на 10% быстрее."
+        "text": "Университеты дают +1 науки и строятся на 10% быстрее."
       }
     ]
   },
@@ -405,13 +401,13 @@
     "name": "Военные поселенцы",
     "type": "Follower",
     "uniques": [
-      "[+2 Production] from [Каструм] tiles [in cities following this religion]",
-      "[+2 Production] from [Военная колония] tiles [in cities following this religion]",
-      "[+2 Production] from [Степной стан] tiles [in cities following this religion]"
+      "[+1 Production] from [Iron] tiles [in cities following this religion]",
+      "[+1 Production] from [Horses] tiles [in cities following this religion]",
+      "[+1 Production] from [Coal] tiles [in cities following this religion]"
     ],
     "civilopediaText": [
       {
-        "text": "Каструм, Военная колония и Степной стан дают +2 производства."
+        "text": "Железо, кони и уголь поддерживают производство."
       }
     ]
   },
@@ -424,7 +420,7 @@
     ],
     "civilopediaText": [
       {
-        "text": "Чудеса строятся на 15% быстрее, мастерские (и Юртовая кузня) дают +1 производства."
+        "text": "Чудеса строятся на 15% быстрее, мастерские дают +1 производства."
       }
     ]
   },
@@ -437,7 +433,7 @@
     ],
     "civilopediaText": [
       {
-        "text": "Банки (и Салон, Высокая казна) дают +1 золота и строятся на 10% быстрее."
+        "text": "Банки дают +1 золота и строятся на 10% быстрее."
       }
     ]
   },
@@ -450,7 +446,7 @@
     ],
     "civilopediaText": [
       {
-        "text": "Монументы (и Обелиск Карнака) +1 культуры; храмы (и Цомпантли, Зиккурат Ура) +1 веры."
+        "text": "Монументы дают +1 культуры, храмы — +1 веры."
       }
     ]
   },
@@ -485,11 +481,11 @@
     "type": "Follower",
     "uniques": [
       "[+1 Gold] from all [Harbor] buildings",
-      "[+1 Production] from all [Королевская верфь] buildings"
+      "[+1 Production] from all [Harbor] buildings"
     ],
     "civilopediaText": [
       {
-        "text": "Порты +1 золота, Королевская верфь +1 производства."
+        "text": "Порты приносят больше золота и производства."
       }
     ]
   },
@@ -583,13 +579,13 @@
     "name": "Придворные таинства",
     "type": "Follower",
     "uniques": [
-      "[+2 Culture] from all [Culture] buildings",
-      "[+2 Gold] from all [Market] buildings",
-      "[+1 Culture] from [Королевский замок] tiles [in cities following this religion]"
+      "[+1 Culture] from all [Culture] buildings",
+      "[+1 Gold] from all [Market] buildings",
+      "[+1 Culture] from [Wine] tiles [in cities following this religion]"
     ],
     "civilopediaText": [
       {
-        "text": "Культура от всех зданий культуры и золото от всех рынков; королевские замки дают дополнительную культуру."
+        "text": "Культурные здания, рынки и виноградники приносят дополнительные доходы."
       }
     ]
   },
