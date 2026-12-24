@@ -18,7 +18,7 @@
     "maintenance": 1,
     "replaces": "Granary",
     "requiredTech": "Pottery",
-    "food": 2
+    "food": 3
   },
   {
     "name": "Цомпантли",
