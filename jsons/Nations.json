@@ -88,7 +88,7 @@
       "[+1 Food] from [Hill] tiles [in all cities]",
       "Units ignore terrain costs when moving into any tile with Hills",
       "[+15]% Strength <when defending> <when fighting in [Hill] tiles>",
-      "[+15]% Strength <when defending> <when fighting in [Mountain] tiles>",
+      "[+150]% Strength <when defending> <when fighting in [Mountain] tiles>",
       "All newly-trained [Land] units [in all cities] receive the [Горец Анд] promotion",
       "[+1 Production] from [Aluminum] tiles [in all cities]",
       "[+1 Gold] from [Gold Ore] tiles [in all cities]",
@@ -143,6 +143,7 @@
     "uniques": [
       "Earn [50]% of killed [Military] unit's [Cost] as [Culture]",
       "[+1 Culture] from [Jungle] tiles [in all cities]",
+      "[+1 Food] from [Jungle] tiles [in all cities]",
       "[+2 Faith] [in capital]",
       "[+20]% Strength <vs [Wounded] units>",
       "[+1 Faith] [in all cities with a [Temple]]",
@@ -509,9 +510,22 @@
       "All newly-trained [Warrior] units [in all cities] receive the [Лекари гипасписты] promotion",
       "All newly-trained [Spearman] units [in all cities] receive the [Стена сарисс] promotion",
       "All newly-trained [Horseman] units [in all cities] receive the [Атака соратников] promotion",
+      "All newly-trained [Knight] units [in all cities] receive the [Атака соратников] promotion",
+      "All newly-trained [Cavalry] units [in all cities] receive the [Атака соратников] promotion",
+      "All newly-trained [Tank] units [in all cities] receive the [Атака соратников] promotion",
       "All newly-trained [Swordsman] units [in all cities] receive the [Македонский удар] promotion",
+      "All newly-trained [Longswordsman] units [in all cities] receive the [Македонский удар] promotion",
+      "All newly-trained [Rifleman] units [in all cities] receive the [Македонский удар] promotion",
+      "All newly-trained [Infantry] units [in all cities] receive the [Македонский удар] promotion",
       "All newly-trained [Archer] units [in all cities] receive the [Критский стрелок] promotion",
+      "All newly-trained [Crossbowman] units [in all cities] receive the [Критский стрелок] promotion",
       "All newly-trained [Catapult] units [in all cities] receive the [Осадное искусство Пеллы] promotion",
+      "All newly-trained [Trebuchet] units [in all cities] receive the [Осадное искусство Пеллы] promotion",
+      "All newly-trained [Cannon] units [in all cities] receive the [Осадное искусство Пеллы] promotion",
+      "All newly-trained [Artillery] units [in all cities] receive the [Осадное искусство Пеллы] promotion",
+      "All newly-trained [Pikeman] units [in all cities] receive the [Стена сарисс] promotion",
+      "All newly-trained [Lancer] units [in all cities] receive the [Стена сарисс] promotion",
+      "All newly-trained [Anti-Tank Gun] units [in all cities] receive the [Стена сарисс] promotion",
       "[+1 Production] from [Iron] tiles [in all cities]",
       "[+1 Gold] from [Horses] tiles [in all cities]",
       "[+1 Production] from each Trade Route"
@@ -566,11 +580,11 @@
       "[+2 Food] [in capital]",
       "[+2 Science] [in capital]",
       "[+1 Production] from [Desert] tiles [in all cities]",
-      "Earn [25]% of killed [Military] unit's [Cost] as [Culture]",
-      "[+15]% Strength <when fighting in [Friendly Land] tiles>",
+      "Earn [15]% of killed [Military] unit's [Cost] as [Culture]",
+      "[+10]% Strength <when fighting in [Friendly Land] tiles>",
       "[+1 Science] from [Wheat] tiles [in all cities]",
       "[+1 Production] from [Cattle] tiles [in all cities]",
-      "[+2 Science] from each Trade Route"
+      "[+1 Science] from each Trade Route"
     ],
     "cities": [
       "Урук",
@@ -631,7 +645,8 @@
       "[+10]% [Culture] [in all cities]",
       "[+1 Culture] from [Marble] tiles [in all cities]",
       "[+1 Gold] from [Wine] tiles [in all cities]",
-      "[+1 Gold] from each Trade Route"
+      "[+1 Gold] from each Trade Route",
+      "City-State Influence recovers at twice the normal rate"
     ],
     "cities": [
       "Афины",
@@ -682,7 +697,7 @@
     "uniqueName": "Британский мир",
     "uniques": [
       "[1] Movement <for [Water] units>",
-      "[+15]% Production when constructing [Water] units [in all cities]",
+      "[+25]% Production when constructing [Water] units [in all cities]",
       "[+2 Gold] [in capital]",
       "[+10]% Strength <when fighting in [Foreign Land] tiles>",
       "[+5]% [Production] [in all cities] <starting from the [Medieval era]>",
